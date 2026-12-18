@@ -32,6 +32,7 @@ public inline fun FirClassSymbol<*>.toPrimaryConstructor(
     this.returnTypeRef = this@toPrimaryConstructor.classId.toFirTypeRef()
     this.status = DEFAULT_STATUS_FOR_STATUSLESS_DECLARATIONS
     this.symbol = FirConstructorSymbol(this@toPrimaryConstructor.classId)
+    initializeIsLocal()
     block(this, this@toPrimaryConstructor)
 }
     .apply {

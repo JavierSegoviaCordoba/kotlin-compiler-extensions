@@ -126,6 +126,10 @@ public final class com/javiersc/kotlin/compiler/extensions/fir/FirFunctionKt {
 	public static final fun nothingFirFunction (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;)Lorg/jetbrains/kotlin/fir/declarations/FirFunction;
 }
 
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirFunction_post2320DevKt {
+	public static final fun buildNothingNamedFunction (Lorg/jetbrains/kotlin/fir/FirModuleData;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;)Lorg/jetbrains/kotlin/fir/declarations/FirFunction;
+}
+
 public final class com/javiersc/kotlin/compiler/extensions/fir/FirLiteralExpressionKt {
 	public static final fun createFirLiteralExpression (Lorg/jetbrains/kotlin/types/ConstantValueKind;Ljava/lang/Object;Lorg/jetbrains/kotlin/KtSourceElement;Ljava/util/List;Z)Lorg/jetbrains/kotlin/fir/expressions/FirLiteralExpression;
 	public static synthetic fun createFirLiteralExpression$default (Lorg/jetbrains/kotlin/types/ConstantValueKind;Ljava/lang/Object;Lorg/jetbrains/kotlin/KtSourceElement;Ljava/util/List;ZILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/expressions/FirLiteralExpression;
@@ -133,6 +137,10 @@ public final class com/javiersc/kotlin/compiler/extensions/fir/FirLiteralExpress
 
 public final class com/javiersc/kotlin/compiler/extensions/fir/FirMemberDeclarationKt {
 	public static final fun getName (Lorg/jetbrains/kotlin/fir/declarations/FirMemberDeclaration;)Lorg/jetbrains/kotlin/name/Name;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirPrimaryConstructorBuilder_post2320DevKt {
+	public static final fun initializeIsLocal (Lorg/jetbrains/kotlin/fir/declarations/builder/FirPrimaryConstructorBuilder;)V
 }
 
 public final class com/javiersc/kotlin/compiler/extensions/fir/FirResolvedTypeRefKt {

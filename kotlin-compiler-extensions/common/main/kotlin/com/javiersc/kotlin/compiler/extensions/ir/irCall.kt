@@ -116,7 +116,7 @@ public inline fun IrFunction.toIrFunctionAccessExpression(
                 block = block,
             )
         }
-    }.apply(block)
+    }
 
 public inline fun IrSimpleFunction.toIrCall(
     startOffset: Int = UNDEFINED_OFFSET,
