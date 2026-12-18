@@ -17,6 +17,9 @@
 ### Fixed
 
 - `extensionReceiverArgument` throws instead of returning `null` without extension receiver
+- `toPrimaryConstructor` and `nothingFirFunction` fail with Kotlin 2.3.20 and later because `isLocal` is not set
+- `IrElement.hasAnnotation` returns `false` for every function call
+- `IrFunction.toIrFunctionAccessExpression` runs its `block` twice
 
 ### Removed
 
