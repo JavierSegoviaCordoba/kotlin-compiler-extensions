@@ -1,5 +1,5 @@
 [versions]
-hubdle = "0.25.0"
+hubdle = "0.25.1"
 hubdleCatalog = "0.16.2"
 jetbrains-kotlin = "2.5.0"
 
