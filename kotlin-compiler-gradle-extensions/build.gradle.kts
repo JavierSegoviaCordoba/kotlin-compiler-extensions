@@ -23,16 +23,16 @@ hubdle {
             }
 
             integrationTest {
-                dependencies {
-                    implementation(gradleKotlinDsl())
+                dependencies { //
                     implementation(hubdle.jetbrains.kotlin.gradle.plugin)
                 }
             }
         }
     }
-}
 
-// `ProjectBuilder` injects classes into the `java.lang` package, which the JDK doesn't open.
-tasks.named<Test>("integrationTest").configure {
-    jvmArgs("--add-opens=java.base/java.lang=ALL-UNNAMED")
+    gradle { //
+        library { //
+            extendedGradle(false)
+        }
+    }
 }
