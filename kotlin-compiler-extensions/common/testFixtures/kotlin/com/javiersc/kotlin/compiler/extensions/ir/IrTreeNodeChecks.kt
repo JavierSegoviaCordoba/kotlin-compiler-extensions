@@ -46,7 +46,7 @@ internal fun checkIrTreeNodes(testFile: IrTestFile) {
         "${call?.symbol?.owner?.name}" == "greet"
     }
     greet.irFile shouldBe file
-    greet.lineNumber shouldBe 35
+    greet.lineNumber shouldBe 37
     greet.parentIrClass shouldBe null
     val lambda: IrFunction? = greet.parentIrFunction
     lambda?.origin shouldBe IrDeclarationOrigin.LOCAL_FUNCTION_FOR_LAMBDA

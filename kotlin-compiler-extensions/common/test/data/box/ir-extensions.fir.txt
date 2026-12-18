@@ -59,6 +59,15 @@ FILE: ir-extensions.kt
             public get(): R|kotlin/Int|
 
     }
+    public final class Box<T> : R|kotlin/Any| {
+        public constructor<T>(value: R|T|): R|com/javiersc/kotlin/compiler/extensions/playground/Box<T>| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val value: R|T| = R|<local>/value|
+            public get(): R|T|
+
+    }
     public final class Counter : R|kotlin/Any| {
         public constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Counter| {
             super<R|kotlin/Any|>()
@@ -110,6 +119,9 @@ FILE: ir-extensions.kt
     }
     public final fun irConstructed(): R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| {
         ^irConstructed R|kotlin/TODO|()
+    }
+    public final fun irBoxed(): R|com/javiersc/kotlin/compiler/extensions/playground/Box<kotlin/String>| {
+        ^irBoxed R|kotlin/TODO|()
     }
     public final fun irLevel(): R|com/javiersc/kotlin/compiler/extensions/playground/Level| {
         ^irLevel R|kotlin/TODO|()
@@ -172,6 +184,12 @@ FILE: ir-extensions.kt
         when () {
             !=(R|com/javiersc/kotlin/compiler/extensions/playground/irConstructed|().R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.name|, String(constructed)) ->  {
                 ^box String(Fail: irConstructed)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irBoxed|().R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Box.value: R|kotlin/String|>|, String(boxed)) ->  {
+                ^box String(Fail: irBoxed)
             }
         }
 
