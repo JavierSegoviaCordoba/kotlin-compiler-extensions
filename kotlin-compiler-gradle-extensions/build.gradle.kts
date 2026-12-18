@@ -1,7 +1,7 @@
 hubdle {
     config {
         analysis()
-        coverage()
+        binaryCompatibilityValidator()
         documentation { //
             api()
         }

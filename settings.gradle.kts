@@ -73,6 +73,8 @@ hubdleSettings {
         version(hubdleCatalogVersion)
         replaceVersion("jetbrains-kotlin" to kotlinVersion)
     }
+
+    coverage()
 }
 
 settings.gradle.beforeProject {

@@ -1,0 +1,846 @@
+FILE fqName:com.javiersc.kotlin.compiler.extensions.playground fileName:/complete.kt
+  CLASS CLASS name:Box modality:FINAL visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box>
+    TYPE_PARAMETER name:T index:0 variance: superTypes:[kotlin.Any?] reified:false
+    PROPERTY name:value visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Box visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'value: T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box.<init>' type=T of com.javiersc.kotlin.compiler.extensions.playground.Box origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-value> visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.Box
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box>
+        correspondingProperty: PROPERTY name:value visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Box visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Box origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> declared in com.javiersc.kotlin.compiler.extensions.playground.Box.<get-value>' type=com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> origin=null
+    CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> [primary]
+      VALUE_PARAMETER kind:Regular name:value index:0 type:T of com.javiersc.kotlin.compiler.extensions.playground.Box
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Box modality:FINAL visibility:public superTypes:[kotlin.Any]' type=kotlin.Unit
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    FUN name:map visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Box<R of com.javiersc.kotlin.compiler.extensions.playground.Box.map>
+      TYPE_PARAMETER name:R index:0 variance: superTypes:[kotlin.Any?] reified:false
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box>
+      VALUE_PARAMETER kind:Regular name:transform index:1 type:kotlin.Function1<T of com.javiersc.kotlin.compiler.extensions.playground.Box, R of com.javiersc.kotlin.compiler.extensions.playground.Box.map>
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun map <R> (transform: kotlin.Function1<T of com.javiersc.kotlin.compiler.extensions.playground.Box, R of com.javiersc.kotlin.compiler.extensions.playground.Box.map>): com.javiersc.kotlin.compiler.extensions.playground.Box<R of com.javiersc.kotlin.compiler.extensions.playground.Box.map> declared in com.javiersc.kotlin.compiler.extensions.playground.Box'
+          CONSTRUCTOR_CALL 'public constructor <init> (value: T of com.javiersc.kotlin.compiler.extensions.playground.Box) declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=com.javiersc.kotlin.compiler.extensions.playground.Box<R of com.javiersc.kotlin.compiler.extensions.playground.Box.map> origin=null
+            TYPE_ARG (of class) T: R of com.javiersc.kotlin.compiler.extensions.playground.Box.map
+            ARG value: CALL 'public abstract fun invoke (p1: P1 of kotlin.Function1): R of kotlin.Function1 declared in kotlin.Function1' type=R of com.javiersc.kotlin.compiler.extensions.playground.Box.map origin=INVOKE
+              ARG <this>: GET_VAR 'transform: kotlin.Function1<T of com.javiersc.kotlin.compiler.extensions.playground.Box, R of com.javiersc.kotlin.compiler.extensions.playground.Box.map> declared in com.javiersc.kotlin.compiler.extensions.playground.Box.map' type=kotlin.Function1<T of com.javiersc.kotlin.compiler.extensions.playground.Box, R of com.javiersc.kotlin.compiler.extensions.playground.Box.map> origin=VARIABLE_AS_FUNCTION
+              ARG p1: CALL 'public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=T of com.javiersc.kotlin.compiler.extensions.playground.Box origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> declared in com.javiersc.kotlin.compiler.extensions.playground.Box.map' type=com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> origin=IMPLICIT_ARGUMENT
+  CLASS CLASS name:Rectangle modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Shape]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+    PROPERTY name:width visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'width: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<init>' type=kotlin.Double origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-width> visibility:public modality:FINAL returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+        correspondingProperty: PROPERTY name:width visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-width> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<get-width>' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+    PROPERTY name:height visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'height: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<init>' type=kotlin.Double origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-height> visibility:public modality:FINAL returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+        correspondingProperty: PROPERTY name:height visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-height> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<get-height>' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+    CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Rectangle [primary]
+      VALUE_PARAMETER kind:Regular name:width index:0 type:kotlin.Double
+      VALUE_PARAMETER kind:Regular name:height index:1 type:kotlin.Double
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Rectangle modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Shape]' type=kotlin.Unit
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.Double [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.component1' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:component2 visibility:public modality:FINAL returnType:kotlin.Double [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component2 (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.component2' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      VALUE_PARAMETER kind:Regular name:width index:1 type:kotlin.Double
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.copy' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+      VALUE_PARAMETER kind:Regular name:height index:2 type:kotlin.Double
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.copy' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (width: kotlin.Double, height: kotlin.Double): com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          CONSTRUCTOR_CALL 'public constructor <init> (width: kotlin.Double, height: kotlin.Double) declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+            ARG width: GET_VAR 'width: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.copy' type=kotlin.Double origin=null
+            ARG height: GET_VAR 'height: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.copy' type=kotlin.Double origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+              GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle [val]
+          TYPE_OP type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=CAST typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+            GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR 'val tmp_0: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+              CONST Boolean type=kotlin.Boolean value=false
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR 'val tmp_0: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        VAR name:result type:kotlin.Int [var]
+          CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.Double' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+        SET_VAR 'var result: kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.hashCode' type=kotlin.Unit origin=EQ
+          CALL 'public final fun plus (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+            ARG <this>: CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=null
+              ARG <this>: GET_VAR 'var result: kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.hashCode' type=kotlin.Int origin=null
+              ARG other: CONST Int type=kotlin.Int value=31
+            ARG other: CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.Double' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          GET_VAR 'var result: kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.hashCode' type=kotlin.Int origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+      overridden:
+        public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="Rectangle("
+            CONST String type=kotlin.String value="width="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:width type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.toString' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+            CONST String type=kotlin.String value=", "
+            CONST String type=kotlin.String value="height="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:height type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.toString' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+            CONST String type=kotlin.String value=")"
+    PROPERTY name:area visibility:public modality:OPEN [val]
+      overridden:
+        public abstract area: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      FUN name:<get-area> visibility:public modality:OPEN returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle
+        correspondingProperty: PROPERTY name:area visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-area> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-area> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle'
+            CALL 'public final fun times (other: kotlin.Double): kotlin.Double declared in kotlin.Double' type=kotlin.Double origin=MUL
+              ARG <this>: CALL 'public final fun <get-width> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=kotlin.Double origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<get-area>' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=IMPLICIT_ARGUMENT
+              ARG other: CALL 'public final fun <get-height> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=kotlin.Double origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle.<get-area>' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=IMPLICIT_ARGUMENT
+  CLASS CLASS name:Square modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Shape]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Square
+    PROPERTY name:side visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'side: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square.<init>' type=kotlin.Double origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-side> visibility:public modality:FINAL returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+        correspondingProperty: PROPERTY name:side visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-side> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.<get-side>' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+    CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Square [primary]
+      VALUE_PARAMETER kind:Regular name:side index:0 type:kotlin.Double
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Square modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Shape]' type=kotlin.Unit
+    FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.Double [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.component1' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Square
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+      VALUE_PARAMETER kind:Regular name:side index:1 type:kotlin.Double
+        EXPRESSION_BODY
+          GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+            receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.copy' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public final fun copy (side: kotlin.Double): com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+          CONSTRUCTOR_CALL 'public constructor <init> (side: kotlin.Double) declared in com.javiersc.kotlin.compiler.extensions.playground.Square' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+            ARG side: GET_VAR 'side: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square.copy' type=kotlin.Double origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+              ARG arg0: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+              ARG arg1: GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+              CONST Boolean type=kotlin.Boolean value=true
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Square
+              GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=kotlin.Any? origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+              CONST Boolean type=kotlin.Boolean value=false
+        VAR IR_TEMPORARY_VARIABLE name:tmp_1 type:com.javiersc.kotlin.compiler.extensions.playground.Square [val]
+          TYPE_OP type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=CAST typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Square
+            GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=kotlin.Any? origin=null
+        WHEN type=kotlin.Unit origin=null
+          BRANCH
+            if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+              ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+                ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+                  receiver: GET_VAR 'val tmp_1: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+            then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+              CONST Boolean type=kotlin.Boolean value=false
+        RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+          CONST Boolean type=kotlin.Boolean value=true
+    FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+          CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.Double' type=kotlin.Int origin=null
+            ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+    FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+      overridden:
+        public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      BLOCK_BODY
+        RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+          STRING_CONCATENATION type=kotlin.String
+            CONST String type=kotlin.String value="Square("
+            CONST String type=kotlin.String value="side="
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:side type:kotlin.Double visibility:private [final]' type=kotlin.Double origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.toString' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+            CONST String type=kotlin.String value=")"
+    PROPERTY name:area visibility:public modality:OPEN [val]
+      overridden:
+        public abstract area: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+      FUN name:<get-area> visibility:public modality:OPEN returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Square
+        correspondingProperty: PROPERTY name:area visibility:public modality:OPEN [val]
+        overridden:
+          public abstract fun <get-area> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun <get-area> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square'
+            CALL 'public final fun times (other: kotlin.Double): kotlin.Double declared in kotlin.Double' type=kotlin.Double origin=MUL
+              ARG <this>: CALL 'public final fun <get-side> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square' type=kotlin.Double origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.<get-area>' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=IMPLICIT_ARGUMENT
+              ARG other: CALL 'public final fun <get-side> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Square' type=kotlin.Double origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Square declared in com.javiersc.kotlin.compiler.extensions.playground.Square.<get-area>' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=IMPLICIT_ARGUMENT
+  CLASS ENUM_CLASS name:Color modality:FINAL visibility:public superTypes:[kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Color
+    PROPERTY name:hex visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:hex type:kotlin.String visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'hex: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Color.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-hex> visibility:public modality:FINAL returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Color
+        correspondingProperty: PROPERTY name:hex visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-hex> (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Color'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:hex type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Color declared in com.javiersc.kotlin.compiler.extensions.playground.Color.<get-hex>' type=com.javiersc.kotlin.compiler.extensions.playground.Color origin=null
+    ENUM_ENTRY name:Red
+      init: EXPRESSION_BODY
+        ENUM_CONSTRUCTOR_CALL 'private constructor <init> (hex: kotlin.String) declared in com.javiersc.kotlin.compiler.extensions.playground.Color'
+          ARG hex: CONST String type=kotlin.String value="#FF0000"
+    ENUM_ENTRY name:Green
+      init: EXPRESSION_BODY
+        ENUM_CONSTRUCTOR_CALL 'private constructor <init> (hex: kotlin.String) declared in com.javiersc.kotlin.compiler.extensions.playground.Color'
+          ARG hex: CONST String type=kotlin.String value="#00FF00"
+    ENUM_ENTRY name:Blue
+      init: EXPRESSION_BODY
+        ENUM_CONSTRUCTOR_CALL 'private constructor <init> (hex: kotlin.String) declared in com.javiersc.kotlin.compiler.extensions.playground.Color'
+          ARG hex: CONST String type=kotlin.String value="#0000FF"
+    CONSTRUCTOR visibility:private returnType:com.javiersc.kotlin.compiler.extensions.playground.Color [primary]
+      VALUE_PARAMETER kind:Regular name:hex index:0 type:kotlin.String
+      BLOCK_BODY
+        ENUM_CONSTRUCTOR_CALL 'public constructor <init> (name: kotlin.String, ordinal: kotlin.Int) declared in kotlin.Enum'
+          TYPE_ARG E: com.javiersc.kotlin.compiler.extensions.playground.Color
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS ENUM_CLASS name:Color modality:FINAL visibility:public superTypes:[kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>]' type=kotlin.Unit
+    FUN ENUM_CLASS_SPECIAL_MEMBER name:valueOf visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Color
+      VALUE_PARAMETER kind:Regular name:value index:0 type:kotlin.String
+      SYNTHETIC_BODY kind=ENUM_VALUEOF
+    FUN ENUM_CLASS_SPECIAL_MEMBER name:values visibility:public modality:FINAL returnType:kotlin.Array<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      SYNTHETIC_BODY kind=ENUM_VALUES
+    FUN FAKE_OVERRIDE name:compareTo visibility:public modality:FINAL returnType:kotlin.Int [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      VALUE_PARAMETER kind:Regular name:other index:1 type:com.javiersc.kotlin.compiler.extensions.playground.Color
+      overridden:
+        public final fun compareTo (other: E of kotlin.Enum): kotlin.Int declared in kotlin.Enum
+    FUN FAKE_OVERRIDE name:describeConstable visibility:public modality:FINAL returnType:@[FlexibleNullability] java.util.Optional<@[FlexibleNullability] java.lang.Enum.EnumDesc<@[FlexibleNullability] com.javiersc.kotlin.compiler.extensions.playground.Color?>?>? [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      overridden:
+        public final fun describeConstable (): @[FlexibleNullability] java.util.Optional<@[FlexibleNullability] java.lang.Enum.EnumDesc<@[FlexibleNullability] E of kotlin.Enum?>?>? declared in kotlin.Enum
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:FINAL returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public final fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Enum
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:FINAL returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      overridden:
+        public final fun hashCode (): kotlin.Int declared in kotlin.Enum
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Enum
+    PROPERTY ENUM_CLASS_SPECIAL_MEMBER name:entries visibility:public modality:FINAL [val]
+      FUN ENUM_CLASS_SPECIAL_MEMBER name:<get-entries> visibility:public modality:FINAL returnType:kotlin.enums.EnumEntries<com.javiersc.kotlin.compiler.extensions.playground.Color>
+        correspondingProperty: PROPERTY ENUM_CLASS_SPECIAL_MEMBER name:entries visibility:public modality:FINAL [val]
+        SYNTHETIC_BODY kind=ENUM_ENTRIES
+    PROPERTY FAKE_OVERRIDE name:name visibility:public modality:FINAL [fake_override,val]
+      annotations:
+        IntrinsicConstEvaluation
+      overridden:
+        public final name: kotlin.String declared in kotlin.Enum
+      FUN FAKE_OVERRIDE name:<get-name> visibility:public modality:FINAL returnType:kotlin.String [fake_override]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+        correspondingProperty: PROPERTY FAKE_OVERRIDE name:name visibility:public modality:FINAL [fake_override,val]
+        overridden:
+          public final fun <get-name> (): kotlin.String declared in kotlin.Enum
+    PROPERTY FAKE_OVERRIDE name:ordinal visibility:public modality:FINAL [fake_override,val]
+      overridden:
+        public final ordinal: kotlin.Int declared in kotlin.Enum
+      FUN FAKE_OVERRIDE name:<get-ordinal> visibility:public modality:FINAL returnType:kotlin.Int [fake_override]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Enum<com.javiersc.kotlin.compiler.extensions.playground.Color>
+        correspondingProperty: PROPERTY FAKE_OVERRIDE name:ordinal visibility:public modality:FINAL [fake_override,val]
+        overridden:
+          public final fun <get-ordinal> (): kotlin.Int declared in kotlin.Enum
+  CLASS INTERFACE name:Result modality:SEALED visibility:public superTypes:[kotlin.Any]
+    sealedSubclasses:
+      CLASS CLASS name:Failure modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Nothing>]
+      CLASS CLASS name:Success modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.Result>
+    TYPE_PARAMETER name:T index:0 variance:out superTypes:[kotlin.Any?] reified:false
+    CLASS CLASS name:Failure modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Nothing>]
+      thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+      PROPERTY name:message visibility:public modality:FINAL [val]
+        FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]
+          EXPRESSION_BODY
+            GET_VAR 'message: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.<init>' type=kotlin.String origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+        FUN DEFAULT_PROPERTY_ACCESSOR name:<get-message> visibility:public modality:FINAL returnType:kotlin.String
+          VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+          correspondingProperty: PROPERTY name:message visibility:public modality:FINAL [val]
+          BLOCK_BODY
+            RETURN type=kotlin.Nothing from='public final fun <get-message> (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+              GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.<get-message>' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+      CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure [primary]
+        VALUE_PARAMETER kind:Regular name:message index:0 type:kotlin.String
+        BLOCK_BODY
+          DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+          INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Failure modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Nothing>]' type=kotlin.Unit
+      FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:kotlin.String [operator]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun component1 (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.component1' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        VALUE_PARAMETER kind:Regular name:message index:1 type:kotlin.String
+          EXPRESSION_BODY
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.copy' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun copy (message: kotlin.String): com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+            CONSTRUCTOR_CALL 'public constructor <init> (message: kotlin.String) declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+              ARG message: GET_VAR 'message: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.copy' type=kotlin.String origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+        overridden:
+          public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+                ARG arg0: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+                ARG arg1: GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=kotlin.Any? origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+                CONST Boolean type=kotlin.Boolean value=true
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+                GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=kotlin.Any? origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+                CONST Boolean type=kotlin.Boolean value=false
+          VAR IR_TEMPORARY_VARIABLE name:tmp_2 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure [val]
+            TYPE_OP type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=CAST typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+              GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=kotlin.Any? origin=null
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+                ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                  ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                    receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+                  ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                    receiver: GET_VAR 'val tmp_2: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+                CONST Boolean type=kotlin.Boolean value=false
+          RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+            CONST Boolean type=kotlin.Boolean value=true
+      FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        overridden:
+          public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+            CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.String' type=kotlin.Int origin=null
+              ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+        overridden:
+          public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure'
+            STRING_CONCATENATION type=kotlin.String
+              CONST String type=kotlin.String value="Failure("
+              CONST String type=kotlin.String value="message="
+              GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:message type:kotlin.String visibility:private [final]' type=kotlin.String origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Failure declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure.toString' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+              CONST String type=kotlin.String value=")"
+    CLASS CLASS name:Success modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>]
+      thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+      TYPE_PARAMETER name:T index:0 variance: superTypes:[kotlin.Any?] reified:false
+      PROPERTY name:value visibility:public modality:FINAL [val]
+        FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]
+          EXPRESSION_BODY
+            GET_VAR 'value: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.<init>' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+        FUN DEFAULT_PROPERTY_ACCESSOR name:<get-value> visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success
+          VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+          correspondingProperty: PROPERTY name:value visibility:public modality:FINAL [val]
+          BLOCK_BODY
+            RETURN type=kotlin.Nothing from='public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+              GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.<get-value>' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+      CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> [primary]
+        VALUE_PARAMETER kind:Regular name:value index:0 type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success
+        BLOCK_BODY
+          DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+          INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Success modality:FINAL visibility:public [data] superTypes:[com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>]' type=kotlin.Unit
+      FUN GENERATED_DATA_CLASS_MEMBER name:component1 visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success [operator]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun component1 (): T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.component1' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:copy visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        VALUE_PARAMETER kind:Regular name:value index:1 type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success
+          EXPRESSION_BODY
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.copy' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun copy (value: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success): com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+            CONSTRUCTOR_CALL 'public constructor <init> (value: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success) declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+              TYPE_ARG (of class) T: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success
+              ARG value: GET_VAR 'value: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.copy' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [operator]
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+        overridden:
+          public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: CALL 'public final fun EQEQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQEQ
+                ARG arg0: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+                ARG arg1: GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=kotlin.Any? origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+                CONST Boolean type=kotlin.Boolean value=true
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: TYPE_OP type=kotlin.Boolean origin=NOT_INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+                GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=kotlin.Any? origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+                CONST Boolean type=kotlin.Boolean value=false
+          VAR IR_TEMPORARY_VARIABLE name:tmp_3 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> [val]
+            TYPE_OP type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=CAST typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+              GET_VAR 'other: kotlin.Any? declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=kotlin.Any? origin=null
+          WHEN type=kotlin.Unit origin=null
+            BRANCH
+              if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+                ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+                  ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                    receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+                  ARG arg1: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                    receiver: GET_VAR 'val tmp_3: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.equals' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+              then: RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+                CONST Boolean type=kotlin.Boolean value=false
+          RETURN type=kotlin.Nothing from='public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+            CONST Boolean type=kotlin.Boolean value=true
+      FUN GENERATED_DATA_CLASS_MEMBER name:hashCode visibility:public modality:OPEN returnType:kotlin.Int
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        overridden:
+          public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun hashCode (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+            WHEN type=kotlin.Int origin=null
+              BRANCH
+                if: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EQEQ
+                  ARG arg0: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                    receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+                  ARG arg1: CONST Null type=kotlin.Nothing? value=null
+                then: CONST Int type=kotlin.Int value=0
+              BRANCH
+                if: CONST Boolean type=kotlin.Boolean value=true
+                then: CALL 'public open fun hashCode (): kotlin.Int declared in kotlin.Any' type=kotlin.Int origin=null
+                  ARG <this>: GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                    receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.hashCode' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+      FUN GENERATED_DATA_CLASS_MEMBER name:toString visibility:public modality:OPEN returnType:kotlin.String
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success>
+        overridden:
+          public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public open fun toString (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success'
+            STRING_CONCATENATION type=kotlin.String
+              CONST String type=kotlin.String value="Success("
+              CONST String type=kotlin.String value="value="
+              GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success origin=null
+                receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success.toString' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success> origin=null
+              CONST String type=kotlin.String value=")"
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+  CLASS INTERFACE name:Shape modality:ABSTRACT visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Shape
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    PROPERTY name:area visibility:public modality:ABSTRACT [val]
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-area> visibility:public modality:ABSTRACT returnType:kotlin.Double
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Shape
+        correspondingProperty: PROPERTY name:area visibility:public modality:ABSTRACT [val]
+  CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Registry
+    PROPERTY name:items visibility:private modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:items type:kotlin.collections.MutableList<kotlin.String> visibility:private [final]
+        EXPRESSION_BODY
+          CALL 'public final fun mutableListOf <T> (): kotlin.collections.MutableList<T of kotlin.collections.mutableListOf> declared in kotlin.collections' type=kotlin.collections.MutableList<kotlin.String> origin=null
+            TYPE_ARG T: kotlin.String
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-items> visibility:private modality:FINAL returnType:kotlin.collections.MutableList<kotlin.String>
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Registry
+        correspondingProperty: PROPERTY name:items visibility:private modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='private final fun <get-items> (): kotlin.collections.MutableList<kotlin.String> declared in com.javiersc.kotlin.compiler.extensions.playground.Registry'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:items type:kotlin.collections.MutableList<kotlin.String> visibility:private [final]' type=kotlin.collections.MutableList<kotlin.String> origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Registry declared in com.javiersc.kotlin.compiler.extensions.playground.Registry.<get-items>' type=com.javiersc.kotlin.compiler.extensions.playground.Registry origin=null
+    CONSTRUCTOR visibility:private returnType:com.javiersc.kotlin.compiler.extensions.playground.Registry [primary]
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]' type=kotlin.Unit
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
+    FUN name:register visibility:public modality:FINAL returnType:kotlin.Unit
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Registry
+      VALUE_PARAMETER kind:Regular name:item index:1 type:kotlin.String
+      BLOCK_BODY
+        CALL 'public final fun plusAssign <T> (<this>: kotlin.collections.MutableCollection<in T of kotlin.collections.plusAssign>, element: T of kotlin.collections.plusAssign): kotlin.Unit declared in kotlin.collections' type=kotlin.Unit origin=PLUSEQ
+          TYPE_ARG T: kotlin.String
+          ARG <this>: CALL 'private final fun <get-items> (): kotlin.collections.MutableList<kotlin.String> declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.collections.MutableList<kotlin.String> origin=PLUSEQ
+            ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Registry declared in com.javiersc.kotlin.compiler.extensions.playground.Registry.register' type=com.javiersc.kotlin.compiler.extensions.playground.Registry origin=IMPLICIT_ARGUMENT
+          ARG element: GET_VAR 'item: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Registry.register' type=kotlin.String origin=null
+    PROPERTY name:size visibility:public modality:FINAL [val]
+      FUN name:<get-size> visibility:public modality:FINAL returnType:kotlin.Int
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Registry
+        correspondingProperty: PROPERTY name:size visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-size> (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Registry'
+            CALL 'public abstract fun <get-size> (): kotlin.Int declared in kotlin.collections.MutableList' type=kotlin.Int origin=GET_PROPERTY
+              ARG <this>: CALL 'private final fun <get-items> (): kotlin.collections.MutableList<kotlin.String> declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.collections.MutableList<kotlin.String> origin=GET_PROPERTY
+                ARG <this>: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Registry declared in com.javiersc.kotlin.compiler.extensions.playground.Registry.<get-size>' type=com.javiersc.kotlin.compiler.extensions.playground.Registry origin=IMPLICIT_ARGUMENT
+  FUN name:box visibility:public modality:FINAL returnType:kotlin.String
+    BLOCK_BODY
+      VAR name:shapes type:kotlin.collections.List<com.javiersc.kotlin.compiler.extensions.playground.Shape> [val]
+        CALL 'public final fun listOf <T> (vararg elements: T of kotlin.collections.listOf): kotlin.collections.List<T of kotlin.collections.listOf> declared in kotlin.collections' type=kotlin.collections.List<com.javiersc.kotlin.compiler.extensions.playground.Shape> origin=null
+          TYPE_ARG T: com.javiersc.kotlin.compiler.extensions.playground.Shape
+          ARG elements: VARARG type=kotlin.Array<out com.javiersc.kotlin.compiler.extensions.playground.Shape> varargElementType=com.javiersc.kotlin.compiler.extensions.playground.Shape
+            CONSTRUCTOR_CALL 'public constructor <init> (width: kotlin.Double, height: kotlin.Double) declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+              ARG width: CONST Double type=kotlin.Double value=2.0
+              ARG height: CONST Double type=kotlin.Double value=3.0
+            CONSTRUCTOR_CALL 'public constructor <init> (side: kotlin.Double) declared in com.javiersc.kotlin.compiler.extensions.playground.Square' type=com.javiersc.kotlin.compiler.extensions.playground.Square origin=null
+              ARG side: CONST Double type=kotlin.Double value=2.0
+      VAR name:totalArea type:kotlin.Double [val]
+        CALL 'public final fun sumOf <T> (<this>: kotlin.collections.Iterable<T of kotlin.collections.sumOf>, selector: kotlin.Function1<T of kotlin.collections.sumOf, kotlin.Double>): kotlin.Double declared in kotlin.collections' type=kotlin.Double origin=null
+          TYPE_ARG T: com.javiersc.kotlin.compiler.extensions.playground.Shape
+          ARG <this>: GET_VAR 'val shapes: kotlin.collections.List<com.javiersc.kotlin.compiler.extensions.playground.Shape> declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.collections.List<com.javiersc.kotlin.compiler.extensions.playground.Shape> origin=null
+          ARG selector: PROPERTY_REFERENCE 'public abstract area: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape' field=null getter='public abstract fun <get-area> (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Shape' setter=null type=kotlin.reflect.KProperty1<com.javiersc.kotlin.compiler.extensions.playground.Shape, kotlin.Double> origin=null
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun ieee754equals (arg0: kotlin.Double?, arg1: kotlin.Double?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: GET_VAR 'val totalArea: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.Double origin=null
+              ARG arg1: CONST Double type=kotlin.Double value=10.0
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            STRING_CONCATENATION type=kotlin.String
+              CONST String type=kotlin.String value="Fail: total area is "
+              GET_VAR 'val totalArea: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.Double origin=null
+      VAR IR_TEMPORARY_VARIABLE name:tmp_4 type:com.javiersc.kotlin.compiler.extensions.playground.Rectangle [val]
+        CONSTRUCTOR_CALL 'public constructor <init> (width: kotlin.Double, height: kotlin.Double) declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+          ARG width: CONST Double type=kotlin.Double value=1.0
+          ARG height: CONST Double type=kotlin.Double value=2.0
+      VAR name:width type:kotlin.Double [val]
+        CALL 'public final fun component1 (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=kotlin.Double origin=COMPONENT_N(index=1)
+          ARG <this>: GET_VAR 'val tmp_4: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+      VAR name:height type:kotlin.Double [val]
+        CALL 'public final fun component2 (): kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.Rectangle' type=kotlin.Double origin=COMPONENT_N(index=2)
+          ARG <this>: GET_VAR 'val tmp_4: com.javiersc.kotlin.compiler.extensions.playground.Rectangle declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=com.javiersc.kotlin.compiler.extensions.playground.Rectangle origin=null
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun ieee754equals (arg0: kotlin.Double?, arg1: kotlin.Double?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun plus (other: kotlin.Double): kotlin.Double declared in kotlin.Double' type=kotlin.Double origin=PLUS
+                ARG <this>: GET_VAR 'val width: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.Double origin=null
+                ARG other: GET_VAR 'val height: kotlin.Double declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.Double origin=null
+              ARG arg1: CONST Double type=kotlin.Double value=3.0
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: destructuring"
+      VAR name:success type:com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> [val]
+        CONSTRUCTOR_CALL 'public constructor <init> (value: T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success) declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<kotlin.Int> origin=null
+          TYPE_ARG (of class) T: kotlin.Int
+          ARG value: CONST Int type=kotlin.Int value=42
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun getOrElse <T> (<this>: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>, default: T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse): T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse declared in com.javiersc.kotlin.compiler.extensions.playground' type=kotlin.Int origin=null
+                TYPE_ARG T: kotlin.Int
+                ARG <this>: GET_VAR 'val success: com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> origin=null
+                ARG default: CONST Int type=kotlin.Int value=0
+              ARG arg1: CONST Int type=kotlin.Int value=42
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: success"
+      VAR name:failure type:com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> [val]
+        CONSTRUCTOR_CALL 'public constructor <init> (message: kotlin.String) declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Failure' type=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure origin=null
+          ARG message: CONST String type=kotlin.String value="Error"
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun getOrElse <T> (<this>: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>, default: T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse): T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse declared in com.javiersc.kotlin.compiler.extensions.playground' type=kotlin.Int origin=null
+                TYPE_ARG T: kotlin.Int
+                ARG <this>: GET_VAR 'val failure: com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=com.javiersc.kotlin.compiler.extensions.playground.Result<kotlin.Int> origin=null
+                ARG default: CONST Int type=kotlin.Int value=-1
+              ARG arg1: CONST Int type=kotlin.Int value=-1
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: failure"
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun joinToString <T> (<this>: kotlin.collections.Iterable<T of kotlin.collections.joinToString>, separator: kotlin.CharSequence, prefix: kotlin.CharSequence, postfix: kotlin.CharSequence, limit: kotlin.Int, truncated: kotlin.CharSequence, transform: kotlin.Function1<T of kotlin.collections.joinToString, kotlin.CharSequence>?): kotlin.String declared in kotlin.collections' type=kotlin.String origin=null
+                TYPE_ARG T: com.javiersc.kotlin.compiler.extensions.playground.Color
+                ARG <this>: CALL 'public final fun <get-entries> (): kotlin.enums.EnumEntries<com.javiersc.kotlin.compiler.extensions.playground.Color> declared in com.javiersc.kotlin.compiler.extensions.playground.Color' type=kotlin.enums.EnumEntries<com.javiersc.kotlin.compiler.extensions.playground.Color> origin=GET_PROPERTY
+                ARG transform: FUN_EXPR type=kotlin.Function1<com.javiersc.kotlin.compiler.extensions.playground.Color, kotlin.CharSequence> origin=LAMBDA
+                  FUN LOCAL_FUNCTION_FOR_LAMBDA name:<anonymous> visibility:local modality:FINAL returnType:kotlin.CharSequence
+                    VALUE_PARAMETER kind:Regular name:it index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Color
+                    BLOCK_BODY
+                      RETURN type=kotlin.Nothing from='local final fun <anonymous> (it: com.javiersc.kotlin.compiler.extensions.playground.Color): kotlin.CharSequence declared in com.javiersc.kotlin.compiler.extensions.playground.box'
+                        CALL 'public final fun <get-hex> (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.Color' type=kotlin.String origin=GET_PROPERTY
+                          ARG <this>: GET_VAR 'it: com.javiersc.kotlin.compiler.extensions.playground.Color declared in com.javiersc.kotlin.compiler.extensions.playground.box.<anonymous>' type=com.javiersc.kotlin.compiler.extensions.playground.Color origin=null
+              ARG arg1: CONST String type=kotlin.String value="#FF0000, #00FF00, #0000FF"
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: color"
+      CALL 'public final fun register (item: kotlin.String): kotlin.Unit declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.Unit origin=null
+        ARG <this>: GET_OBJECT 'CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]' type=com.javiersc.kotlin.compiler.extensions.playground.Registry
+        ARG item: CONST String type=kotlin.String value="first"
+      CALL 'public final fun register (item: kotlin.String): kotlin.Unit declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.Unit origin=null
+        ARG <this>: GET_OBJECT 'CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]' type=com.javiersc.kotlin.compiler.extensions.playground.Registry
+        ARG item: CONST String type=kotlin.String value="second"
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun <get-size> (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.Int origin=GET_PROPERTY
+                ARG <this>: GET_OBJECT 'CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]' type=com.javiersc.kotlin.compiler.extensions.playground.Registry
+              ARG arg1: CONST Int type=kotlin.Int value=2
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            STRING_CONCATENATION type=kotlin.String
+              CONST String type=kotlin.String value="Fail: registry size is "
+              CALL 'public final fun <get-size> (): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.Registry' type=kotlin.Int origin=GET_PROPERTY
+                ARG <this>: GET_OBJECT 'CLASS OBJECT name:Registry modality:FINAL visibility:public superTypes:[kotlin.Any]' type=com.javiersc.kotlin.compiler.extensions.playground.Registry
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=kotlin.Int origin=GET_PROPERTY
+                ARG <this>: CALL 'public final fun map <R> (transform: kotlin.Function1<T of com.javiersc.kotlin.compiler.extensions.playground.Box, R of com.javiersc.kotlin.compiler.extensions.playground.Box.map>): com.javiersc.kotlin.compiler.extensions.playground.Box<R of com.javiersc.kotlin.compiler.extensions.playground.Box.map> declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.Int> origin=null
+                  TYPE_ARG R: kotlin.Int
+                  ARG <this>: CONSTRUCTOR_CALL 'public constructor <init> (value: T of com.javiersc.kotlin.compiler.extensions.playground.Box) declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.Int> origin=null
+                    TYPE_ARG (of class) T: kotlin.Int
+                    ARG value: CONST Int type=kotlin.Int value=21
+                  ARG transform: FUN_EXPR type=kotlin.Function1<kotlin.Int, kotlin.Int> origin=LAMBDA
+                    FUN LOCAL_FUNCTION_FOR_LAMBDA name:<anonymous> visibility:local modality:FINAL returnType:kotlin.Int
+                      VALUE_PARAMETER kind:Regular name:it index:0 type:kotlin.Int
+                      BLOCK_BODY
+                        RETURN type=kotlin.Nothing from='local final fun <anonymous> (it: kotlin.Int): kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.box'
+                          CALL 'public final fun times (other: kotlin.Int): kotlin.Int declared in kotlin.Int' type=kotlin.Int origin=MUL
+                            ARG <this>: GET_VAR 'it: kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.box.<anonymous>' type=kotlin.Int origin=null
+                            ARG other: CONST Int type=kotlin.Int value=2
+              ARG arg1: CONST Int type=kotlin.Int value=42
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: box"
+      VAR name:shouted type:kotlin.String [val]
+        CALL 'public final fun measure <T> (block: kotlin.Function0<T of com.javiersc.kotlin.compiler.extensions.playground.measure>): T of com.javiersc.kotlin.compiler.extensions.playground.measure declared in com.javiersc.kotlin.compiler.extensions.playground' type=kotlin.String origin=null
+          TYPE_ARG T: kotlin.String
+          ARG block: FUN_EXPR type=kotlin.Function0<kotlin.String> origin=LAMBDA
+            FUN LOCAL_FUNCTION_FOR_LAMBDA name:<anonymous> visibility:local modality:FINAL returnType:kotlin.String
+              BLOCK_BODY
+                RETURN type=kotlin.Nothing from='local final fun <anonymous> (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.box'
+                  CALL 'public final fun shout (<this>: kotlin.String): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground' type=kotlin.String origin=null
+                    ARG <this>: CONST String type=kotlin.String value="hello"
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: GET_VAR 'val shouted: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.String origin=null
+              ARG arg1: CONST String type=kotlin.String value="HELLO!"
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            STRING_CONCATENATION type=kotlin.String
+              CONST String type=kotlin.String value="Fail: shouted is "
+              GET_VAR 'val shouted: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.box' type=kotlin.String origin=null
+      RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+        CONST String type=kotlin.String value="OK"
+  FUN name:getOrElse visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse
+    TYPE_PARAMETER name:T index:0 variance: superTypes:[kotlin.Any?] reified:false
+    VALUE_PARAMETER kind:ExtensionReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>
+    VALUE_PARAMETER kind:Regular name:default index:1 type:T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun getOrElse <T> (<this>: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>, default: T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse): T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse declared in com.javiersc.kotlin.compiler.extensions.playground'
+        BLOCK type=T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse origin=WHEN
+          VAR IR_TEMPORARY_VARIABLE name:tmp_5 type:com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> [val]
+            GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> declared in com.javiersc.kotlin.compiler.extensions.playground.getOrElse' type=com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> origin=null
+          WHEN type=T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse origin=WHEN
+            BRANCH
+              if: TYPE_OP type=kotlin.Boolean origin=INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>
+                GET_VAR 'val tmp_5: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> declared in com.javiersc.kotlin.compiler.extensions.playground.getOrElse' type=com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> origin=null
+              then: CALL 'public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Result.Success declared in com.javiersc.kotlin.compiler.extensions.playground.Result.Success' type=T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse origin=GET_PROPERTY
+                ARG <this>: TYPE_OP type=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> origin=IMPLICIT_CAST typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Success<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse>
+                  GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> declared in com.javiersc.kotlin.compiler.extensions.playground.getOrElse' type=com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> origin=IMPLICIT_ARGUMENT
+            BRANCH
+              if: TYPE_OP type=kotlin.Boolean origin=INSTANCEOF typeOperand=com.javiersc.kotlin.compiler.extensions.playground.Result.Failure
+                GET_VAR 'val tmp_5: com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> declared in com.javiersc.kotlin.compiler.extensions.playground.getOrElse' type=com.javiersc.kotlin.compiler.extensions.playground.Result<T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse> origin=null
+              then: GET_VAR 'default: T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse declared in com.javiersc.kotlin.compiler.extensions.playground.getOrElse' type=T of com.javiersc.kotlin.compiler.extensions.playground.getOrElse origin=null
+            BRANCH
+              if: CONST Boolean type=kotlin.Boolean value=true
+              then: CALL 'public final fun noWhenBranchMatchedException (): kotlin.Nothing declared in kotlin.internal.ir' type=kotlin.Nothing origin=null
+  FUN name:measure visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.measure [inline]
+    TYPE_PARAMETER name:T index:0 variance: superTypes:[kotlin.Any?] reified:false
+    VALUE_PARAMETER kind:Regular name:block index:0 type:kotlin.Function0<T of com.javiersc.kotlin.compiler.extensions.playground.measure>
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun measure <T> (block: kotlin.Function0<T of com.javiersc.kotlin.compiler.extensions.playground.measure>): T of com.javiersc.kotlin.compiler.extensions.playground.measure declared in com.javiersc.kotlin.compiler.extensions.playground'
+        CALL 'public abstract fun invoke (): R of kotlin.Function0 declared in kotlin.Function0' type=T of com.javiersc.kotlin.compiler.extensions.playground.measure origin=INVOKE
+          ARG <this>: GET_VAR 'block: kotlin.Function0<T of com.javiersc.kotlin.compiler.extensions.playground.measure> declared in com.javiersc.kotlin.compiler.extensions.playground.measure' type=kotlin.Function0<T of com.javiersc.kotlin.compiler.extensions.playground.measure> origin=VARIABLE_AS_FUNCTION
+  FUN name:shout visibility:public modality:FINAL returnType:kotlin.String
+    VALUE_PARAMETER kind:ExtensionReceiver name:<this> index:0 type:kotlin.String
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun shout (<this>: kotlin.String): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+        CALL 'public final fun plus (other: kotlin.Any?): kotlin.String declared in kotlin.String' type=kotlin.String origin=PLUS
+          ARG <this>: CALL 'public final fun uppercase (<this>: kotlin.String): kotlin.String declared in kotlin.text' type=kotlin.String origin=null
+            ARG <this>: GET_VAR '<this>: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.shout' type=kotlin.String origin=IMPLICIT_ARGUMENT
+          ARG other: CONST String type=kotlin.String value="!"
