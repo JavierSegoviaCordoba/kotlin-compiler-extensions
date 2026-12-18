@@ -6,5 +6,6 @@ internal class FakeFirExtensionRegistrar : FirExtensionRegistrar() {
 
     override fun ExtensionRegistrarContext.configurePlugin() {
         +::FakeFirDeclarationGeneration
+        +::FakeFirCheckers
     }
 }

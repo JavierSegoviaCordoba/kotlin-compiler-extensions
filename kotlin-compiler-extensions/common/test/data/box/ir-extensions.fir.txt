@@ -1,0 +1,216 @@
+FILE: ir-extensions.kt
+    package com.javiersc.kotlin.compiler.extensions.playground
+
+    public final annotation class Marker : R|kotlin/Annotation| {
+        public constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Marker| {
+            super<R|kotlin/Any|>()
+        }
+
+    }
+    public final enum class Level : R|kotlin/Enum<com/javiersc/kotlin/compiler/extensions/playground/Level>| {
+        private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Level| {
+            super<R|kotlin/Enum<com/javiersc/kotlin/compiler/extensions/playground/Level>|>()
+        }
+
+        public final static enum entry Low: R|com/javiersc/kotlin/compiler/extensions/playground/Level|
+        public final static enum entry High: R|com/javiersc/kotlin/compiler/extensions/playground/Level|
+        public final static fun values(): R|kotlin/Array<com/javiersc/kotlin/compiler/extensions/playground/Level>| {
+        }
+
+        public final static fun valueOf(value: R|kotlin/String|): R|com/javiersc/kotlin/compiler/extensions/playground/Level| {
+        }
+
+        public final static val entries: R|kotlin/enums/EnumEntries<com/javiersc/kotlin/compiler/extensions/playground/Level>|
+            public static get(): R|kotlin/enums/EnumEntries<com/javiersc/kotlin/compiler/extensions/playground/Level>|
+
+    }
+    public final object Singleton : R|kotlin/Any| {
+        private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Singleton| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val text: R|kotlin/String| = String(singleton)
+            public get(): R|kotlin/String|
+
+    }
+    public final class Greeter : R|kotlin/Any| {
+        public constructor(name: R|kotlin/String|): R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val name: R|kotlin/String| = R|<local>/name|
+            public get(): R|kotlin/String|
+
+        public final fun self(): R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| {
+            ^self R|kotlin/TODO|(String(The IR extension returns the dispatch receiver))
+        }
+
+        public final fun <R> map(transform: R|(kotlin/String) -> R|): R|R| {
+            ^map R|<local>/transform|.R|SubstitutionOverride<kotlin/Function1.invoke: R|R|>|(this@R|com/javiersc/kotlin/compiler/extensions/playground/Greeter|.R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.name|)
+        }
+
+    }
+    @R|kotlin/jvm/JvmInline|() public final value class Id : R|kotlin/Any| {
+        public constructor(value: R|kotlin/Int|): R|com/javiersc/kotlin/compiler/extensions/playground/Id| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val value: R|kotlin/Int| = R|<local>/value|
+            public get(): R|kotlin/Int|
+
+    }
+    public final class Counter : R|kotlin/Any| {
+        public constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Counter| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val initial: R|kotlin/Int| = Int(0)
+            public get(): R|kotlin/Int|
+
+    }
+    @R|com/javiersc/kotlin/compiler/extensions/playground/Marker|() public final fun marked(): R|kotlin/String| {
+        ^marked String(marked)
+    }
+    context(prefix: R|kotlin/String|)
+    public final fun R|kotlin/String|.greet(times: R|kotlin/Int|): R|kotlin/String| {
+        ^greet R|<local>/prefix|.R|kotlin/String.plus|(this@R|com/javiersc/kotlin/compiler/extensions/playground/greet|.R|kotlin/text/repeat|(R|<local>/times|))
+    }
+    public final fun copyright(text: R|kotlin/String|): R|kotlin/String| {
+        ^copyright <strcat>(String((c) ), R|<local>/text|)
+    }
+    public final fun calls(): R|kotlin/String| {
+        ^calls R|kotlin/with|<R|kotlin/String|, R|kotlin/String|>(String(Hi ), <L> = with@fun R|kotlin/String|.<anonymous>(): R|kotlin/String| <inline=Inline, kind=EXACTLY_ONCE>  {
+            ^ context(this@R|special/anonymous|) String(Ho).R|com/javiersc/kotlin/compiler/extensions/playground/greet|(Int(2))
+        }
+        ).R|kotlin/String.plus|(R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.Greeter|(String(Ada)).R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.map|<R|kotlin/Int|>(<L> = map@fun <anonymous>(it: R|kotlin/String|): R|kotlin/Int| <inline=NoInline>  {
+            ^ R|<local>/it|.R|kotlin/String.length|
+        }
+        )).R|kotlin/String.plus|(R|com/javiersc/kotlin/compiler/extensions/playground/marked|())
+    }
+    public final fun irText(): R|kotlin/String| {
+        R|kotlin/TODO|()
+    }
+    public final fun irVariable(): R|kotlin/String| {
+        ^irVariable R|kotlin/TODO|()
+    }
+    public final fun irCopiedReturn(): R|kotlin/String| {
+        ^irCopiedReturn R|kotlin/TODO|()
+    }
+    public final fun irBuilt(): R|kotlin/String| {
+        ^irBuilt R|kotlin/TODO|()
+    }
+    public final fun irDelegated(text: R|kotlin/String|): R|kotlin/String| {
+        ^irDelegated R|kotlin/TODO|()
+    }
+    public final fun irDeclared(text: R|kotlin/String|): R|kotlin/String| {
+        ^irDeclared R|kotlin/TODO|()
+    }
+    public final fun irGreeter(): R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| {
+        ^irGreeter R|kotlin/TODO|()
+    }
+    public final fun irConstructed(): R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| {
+        ^irConstructed R|kotlin/TODO|()
+    }
+    public final fun irLevel(): R|com/javiersc/kotlin/compiler/extensions/playground/Level| {
+        ^irLevel R|kotlin/TODO|()
+    }
+    public final fun irSingleton(): R|com/javiersc/kotlin/compiler/extensions/playground/Singleton| {
+        ^irSingleton R|kotlin/TODO|()
+    }
+    public final fun irLambda(): R|() -> kotlin/String| {
+        ^irLambda R|kotlin/TODO|()
+    }
+    public final fun box(): R|kotlin/String| {
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/calls|(), String(Hi HoHo3marked)) ->  {
+                ^box String(Fail: calls)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irText|(), String(text)) ->  {
+                ^box String(Fail: irText)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irVariable|(), String(variable)) ->  {
+                ^box String(Fail: irVariable)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irCopiedReturn|(), String(copied)) ->  {
+                ^box String(Fail: irCopiedReturn)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irBuilt|(), String(built)) ->  {
+                ^box String(Fail: irBuilt)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irDelegated|(String(delegated)), String((c) delegated)) ->  {
+                ^box String(Fail: irDelegated)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irDeclared|(String(declared)), String((c) declared)) ->  {
+                ^box String(Fail: irDeclared)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irGreeter|().R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.name|, String(greeter)) ->  {
+                ^box String(Fail: irGreeter)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irConstructed|().R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.name|, String(constructed)) ->  {
+                ^box String(Fail: irConstructed)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irLevel|(), Q|com/javiersc/kotlin/compiler/extensions/playground/Level|.R|com/javiersc/kotlin/compiler/extensions/playground/Level.High|) ->  {
+                ^box String(Fail: irLevel)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irSingleton|().R|com/javiersc/kotlin/compiler/extensions/playground/Singleton.text|, String(singleton)) ->  {
+                ^box String(Fail: irSingleton)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/irLambda|().R|SubstitutionOverride<kotlin/Function0.invoke: R|kotlin/String|>|(), String(lambda)) ->  {
+                ^box String(Fail: irLambda)
+            }
+        }
+
+        lval greeter: R|com/javiersc/kotlin/compiler/extensions/playground/Greeter| = R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.Greeter|(String(self))
+        when () {
+            !==(R|<local>/greeter|.R|com/javiersc/kotlin/compiler/extensions/playground/Greeter.self|(), R|<local>/greeter|) ->  {
+                ^box String(Fail: self)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/Counter.Counter|().R|com/javiersc/kotlin/compiler/extensions/playground/Counter.initial|, Int(42)) ->  {
+                ^box String(Fail: initial)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/Id.Id|(Int(1)).R|com/javiersc/kotlin/compiler/extensions/playground/Id.value|, Int(1)) ->  {
+                ^box String(Fail: id)
+            }
+        }
+
+        ^box String(OK)
+    }
