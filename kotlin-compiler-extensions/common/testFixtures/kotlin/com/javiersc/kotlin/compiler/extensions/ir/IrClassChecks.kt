@@ -46,6 +46,9 @@ internal fun checkIrClasses(testFile: IrTestFile) {
     val greeterContainer: IrAnnotationContainer = greeter
     idContainer.hasAnnotation<JvmInline>() shouldBe true
     greeterContainer.hasAnnotation<JvmInline>() shouldBe false
+    id.hasAnnotation<JvmInline>() shouldBe true
+    greeter.hasAnnotation<JvmInline>() shouldBe false
+    testFile.file.hasAnnotation<JvmInline>() shouldBe false
     val idElement: IrElement = id
     idElement.hasAnnotation<JvmInline>() shouldBe true
     val marked: IrElement = testFile.function("marked")

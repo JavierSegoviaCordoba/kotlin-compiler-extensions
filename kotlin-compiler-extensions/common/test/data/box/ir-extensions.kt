@@ -21,6 +21,8 @@ class Greeter(val name: String) {
 
 @JvmInline value class Id(val value: Int)
 
+class Box<T>(val value: T)
+
 class Counter {
     val initial: Int = 0
 }
@@ -54,6 +56,8 @@ fun irGreeter(): Greeter = TODO()
 
 fun irConstructed(): Greeter = TODO()
 
+fun irBoxed(): Box<String> = TODO()
+
 fun irLevel(): Level = TODO()
 
 fun irSingleton(): Singleton = TODO()
@@ -70,6 +74,7 @@ fun box(): String {
     if (irDeclared("declared") != "(c) declared") return "Fail: irDeclared"
     if (irGreeter().name != "greeter") return "Fail: irGreeter"
     if (irConstructed().name != "constructed") return "Fail: irConstructed"
+    if (irBoxed().value != "boxed") return "Fail: irBoxed"
     if (irLevel() != Level.High) return "Fail: irLevel"
     if (irSingleton().text != "singleton") return "Fail: irSingleton"
     if (irLambda()() != "lambda") return "Fail: irLambda"

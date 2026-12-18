@@ -220,4 +220,10 @@ private fun checkIrCallBuilders(testFile: IrTestFile) {
     constructorCall.type shouldBe greeter.defaultType
     (constructor.toIrFunctionAccessExpression() as IrConstructorCall).symbol shouldBe
         constructor.symbol
+
+    val boxConstructor: IrConstructor = checkNotNull(testFile.irClass("Box").primaryConstructor)
+    val boxCall: IrConstructorCall = boxConstructor.toIrConstructorCall()
+    boxCall.typeArguments.size shouldBe 1
+    boxCall.constructorTypeArgumentsCount shouldBe 0
+    boxConstructor.toIrFunctionAccessExpression().typeArguments.size shouldBe 1
 }

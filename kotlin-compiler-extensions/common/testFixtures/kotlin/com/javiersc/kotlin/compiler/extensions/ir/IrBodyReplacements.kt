@@ -91,6 +91,15 @@ private fun replaceIrCallBodies(testFile: IrTestFile) {
     testFile.function("irConstructed").returns {
         constructor.toIrConstructorCall { arguments[0] = string("constructed") }
     }
+
+    val stringType = context.irBuiltIns.stringType
+    val box: IrClass = testFile.irClass("Box")
+    testFile.function("irBoxed").returns {
+        checkNotNull(box.primaryConstructor).toIrConstructorCall(type = box.typeWith(stringType)) {
+            typeArguments[0] = stringType
+            arguments[0] = string("boxed")
+        }
+    }
 }
 
 context(context: IrPluginContext)

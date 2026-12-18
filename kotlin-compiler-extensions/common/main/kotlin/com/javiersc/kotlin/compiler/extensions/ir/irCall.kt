@@ -22,6 +22,7 @@ import org.jetbrains.kotlin.ir.symbols.IrConstructorSymbol
 import org.jetbrains.kotlin.ir.symbols.IrFunctionSymbol
 import org.jetbrains.kotlin.ir.symbols.IrSimpleFunctionSymbol
 import org.jetbrains.kotlin.ir.types.IrType
+import org.jetbrains.kotlin.ir.util.allTypeParameters
 
 public val IrCall.dispatchReceiverArgument: IrExpression?
     get() = argumentsMap().filterValues(IrValueParameter::isDispatchReceiver).keys.firstOrNull()
@@ -84,7 +85,7 @@ public inline fun IrFunction.toIrFunctionAccessExpression(
     endOffset: Int = UNDEFINED_OFFSET,
     symbol: IrFunctionSymbol = this.symbol,
     type: IrType = symbol.owner.returnType,
-    typeArgumentsCount: Int = symbol.owner.typeParameters.size,
+    typeArgumentsCount: Int = symbol.owner.allTypeParameters.size,
     origin: IrStatementOrigin? = null,
     superQualifierSymbol: IrClassSymbol? = null,
     source: SourceElement = SourceElement.NO_SOURCE,
@@ -150,7 +151,8 @@ public inline fun IrConstructor.toIrConstructorCall(
     endOffset: Int = UNDEFINED_OFFSET,
     symbol: IrConstructorSymbol = this.symbol,
     type: IrType = symbol.owner.returnType,
-    typeArgumentsCount: Int = symbol.owner.typeParameters.size,
+    typeArgumentsCount: Int = symbol.owner.allTypeParameters.size,
+    constructorTypeArgumentsCount: Int = symbol.owner.typeParameters.size,
     origin: IrStatementOrigin? = null,
     source: SourceElement = SourceElement.NO_SOURCE,
     block: IrFunctionAccessExpression.() -> Unit = {},
@@ -161,7 +163,7 @@ public inline fun IrConstructor.toIrConstructorCall(
             type = type,
             symbol = symbol,
             typeArgumentsCount = typeArgumentsCount,
-            constructorTypeArgumentsCount = typeArgumentsCount,
+            constructorTypeArgumentsCount = constructorTypeArgumentsCount,
             origin = origin,
             source = source,
         )

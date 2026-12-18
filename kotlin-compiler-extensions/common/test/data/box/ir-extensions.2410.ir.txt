@@ -18,6 +18,38 @@ FILE fqName:com.javiersc.kotlin.compiler.extensions.playground fileName:/ir-exte
       VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
       overridden:
         public open fun toString (): kotlin.String declared in kotlin.Annotation
+  CLASS CLASS name:Box modality:FINAL visibility:public superTypes:[kotlin.Any]
+    thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box>
+    TYPE_PARAMETER name:T index:0 variance: superTypes:[kotlin.Any?] reified:false
+    PROPERTY name:value visibility:public modality:FINAL [val]
+      FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Box visibility:private [final]
+        EXPRESSION_BODY
+          GET_VAR 'value: T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box.<init>' type=T of com.javiersc.kotlin.compiler.extensions.playground.Box origin=INITIALIZE_PROPERTY_FROM_PARAMETER
+      FUN DEFAULT_PROPERTY_ACCESSOR name:<get-value> visibility:public modality:FINAL returnType:T of com.javiersc.kotlin.compiler.extensions.playground.Box
+        VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box>
+        correspondingProperty: PROPERTY name:value visibility:public modality:FINAL [val]
+        BLOCK_BODY
+          RETURN type=kotlin.Nothing from='public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box'
+            GET_FIELD 'FIELD PROPERTY_BACKING_FIELD name:value type:T of com.javiersc.kotlin.compiler.extensions.playground.Box visibility:private [final]' type=T of com.javiersc.kotlin.compiler.extensions.playground.Box origin=null
+              receiver: GET_VAR '<this>: com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> declared in com.javiersc.kotlin.compiler.extensions.playground.Box.<get-value>' type=com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> origin=null
+    CONSTRUCTOR visibility:public returnType:com.javiersc.kotlin.compiler.extensions.playground.Box<T of com.javiersc.kotlin.compiler.extensions.playground.Box> [primary]
+      VALUE_PARAMETER kind:Regular name:value index:0 type:T of com.javiersc.kotlin.compiler.extensions.playground.Box
+      BLOCK_BODY
+        DELEGATING_CONSTRUCTOR_CALL 'public constructor <init> () declared in kotlin.Any'
+        INSTANCE_INITIALIZER_CALL classDescriptor='CLASS CLASS name:Box modality:FINAL visibility:public superTypes:[kotlin.Any]' type=kotlin.Unit
+    FUN FAKE_OVERRIDE name:equals visibility:public modality:OPEN returnType:kotlin.Boolean [fake_override,operator]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      VALUE_PARAMETER kind:Regular name:other index:1 type:kotlin.Any?
+      overridden:
+        public open fun equals (other: kotlin.Any?): kotlin.Boolean declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:hashCode visibility:public modality:OPEN returnType:kotlin.Int [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun hashCode (): kotlin.Int declared in kotlin.Any
+    FUN FAKE_OVERRIDE name:toString visibility:public modality:OPEN returnType:kotlin.String [fake_override]
+      VALUE_PARAMETER kind:DispatchReceiver name:<this> index:0 type:kotlin.Any
+      overridden:
+        public open fun toString (): kotlin.String declared in kotlin.Any
   CLASS CLASS name:Counter modality:FINAL visibility:public superTypes:[kotlin.Any]
     thisReceiver: VALUE_PARAMETER INSTANCE_RECEIVER kind:DispatchReceiver name:<this> type:com.javiersc.kotlin.compiler.extensions.playground.Counter
     PROPERTY name:initial visibility:public modality:FINAL [val]
@@ -336,6 +368,15 @@ FILE fqName:com.javiersc.kotlin.compiler.extensions.playground fileName:/ir-exte
         BRANCH
           if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
             ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
+              ARG arg0: CALL 'public final fun <get-value> (): T of com.javiersc.kotlin.compiler.extensions.playground.Box declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=kotlin.String origin=GET_PROPERTY
+                ARG <this>: CALL 'public final fun irBoxed (): com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.String> declared in com.javiersc.kotlin.compiler.extensions.playground' type=com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.String> origin=null
+              ARG arg1: CONST String type=kotlin.String value="boxed"
+          then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
+            CONST String type=kotlin.String value="Fail: irBoxed"
+      WHEN type=kotlin.Unit origin=IF
+        BRANCH
+          if: CALL 'public final fun not (): kotlin.Boolean declared in kotlin.Boolean' type=kotlin.Boolean origin=EXCLEQ
+            ARG <this>: CALL 'public final fun EQEQ (arg0: kotlin.Any?, arg1: kotlin.Any?): kotlin.Boolean declared in kotlin.internal.ir' type=kotlin.Boolean origin=EXCLEQ
               ARG arg0: CALL 'public final fun irLevel (): com.javiersc.kotlin.compiler.extensions.playground.Level declared in com.javiersc.kotlin.compiler.extensions.playground' type=com.javiersc.kotlin.compiler.extensions.playground.Level origin=null
               ARG arg1: GET_ENUM 'ENUM_ENTRY name:High' type=com.javiersc.kotlin.compiler.extensions.playground.Level
           then: RETURN type=kotlin.Nothing from='public final fun box (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'
@@ -439,6 +480,12 @@ FILE fqName:com.javiersc.kotlin.compiler.extensions.playground fileName:/ir-exte
           ARG other: CALL 'public final fun repeat (<this>: kotlin.CharSequence, n: kotlin.Int): kotlin.String declared in kotlin.text' type=kotlin.String origin=null
             ARG <this>: GET_VAR '<this>: kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground.greet' type=kotlin.String origin=null
             ARG n: GET_VAR 'times: kotlin.Int declared in com.javiersc.kotlin.compiler.extensions.playground.greet' type=kotlin.Int origin=null
+  FUN name:irBoxed visibility:public modality:FINAL returnType:com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.String>
+    BLOCK_BODY
+      RETURN type=kotlin.Nothing from='public final fun irBoxed (): com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.String> declared in com.javiersc.kotlin.compiler.extensions.playground'
+        CONSTRUCTOR_CALL 'public constructor <init> (value: T of com.javiersc.kotlin.compiler.extensions.playground.Box) declared in com.javiersc.kotlin.compiler.extensions.playground.Box' type=com.javiersc.kotlin.compiler.extensions.playground.Box<kotlin.String> origin=null
+          TYPE_ARG (of class) T: kotlin.String
+          ARG value: CONST String type=kotlin.String value="boxed"
   FUN name:irBuilt visibility:public modality:FINAL returnType:kotlin.String
     BLOCK_BODY
       RETURN type=kotlin.Nothing from='public final fun irBuilt (): kotlin.String declared in com.javiersc.kotlin.compiler.extensions.playground'

@@ -20,6 +20,8 @@
 - `toPrimaryConstructor` and `nothingFirFunction` fail with Kotlin 2.3.20 and later because `isLocal` is not set
 - `IrElement.hasAnnotation` returns `false` for every function call
 - `IrFunction.toIrFunctionAccessExpression` runs its `block` twice
+- `hasAnnotation<T>()` is ambiguous on IR declarations and files
+- `toIrConstructorCall` and `toIrFunctionAccessExpression` ignore the class type parameters of a constructor
 
 ### Removed
 
