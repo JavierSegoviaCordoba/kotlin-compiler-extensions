@@ -4,6 +4,20 @@
 
 ### Added
 
+### Changed
+
+### Deprecated
+
+### Fixed
+
+### Removed
+
+### Updated
+
+## [0.18.0+2.5.0] - 2026-12-18
+
+### Added
+
 - support for several Kotlin versions (2.2.0 and later) in one release
 
 ### Changed
@@ -428,7 +442,9 @@
 
 - `kotlin-compiler-test` to `kotlin-compiler-extensions-test`
 
-[Unreleased]: https://github.com/JavierSegoviaCordoba/kotlin-compiler-extensions/compare/0.17.0+2.4.20...HEAD
+[Unreleased]: https://github.com/JavierSegoviaCordoba/kotlin-compiler-extensions/compare/0.18.0+2.5.0...HEAD
+
+[0.18.0+2.5.0]: https://github.com/JavierSegoviaCordoba/kotlin-compiler-extensions/compare/0.17.0+2.4.20...0.18.0+2.5.0
 
 [0.17.0+2.4.20]: https://github.com/JavierSegoviaCordoba/kotlin-compiler-extensions/compare/0.16.0+2.4.20...0.17.0+2.4.20
 
