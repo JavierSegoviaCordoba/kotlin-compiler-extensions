@@ -21,6 +21,7 @@
 ### Removed
 
 - `kotlin-compiler-test-extensions`
+- `KotlinCompilerExtensionsProjectData`
 
 ### Updated
 

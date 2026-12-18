@@ -11,6 +11,11 @@ import org.jetbrains.kotlin.name.ClassId
 context(context: IrPluginContext)
 public inline fun IrFile.firstIrClass(classId: ClassId): IrClass = firstIrClassOrNull(classId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrClass(classId: ClassId): IrClass = firstIrClassOrNull(classId)!!
 
@@ -18,6 +23,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrClassOrNull(classId: ClassId): IrClass? =
     firstIrClassSymbolOrNull(classId)?.owner
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrClassOrNull(classId: ClassId): IrClass? =
     firstIrClassSymbolOrNull(classId)?.owner
@@ -26,6 +36,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrClassSymbol(classId: ClassId): IrClassSymbol =
     firstIrClassSymbolOrNull(classId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrClassSymbol(classId: ClassId): IrClassSymbol =
     firstIrClassSymbolOrNull(classId)!!
@@ -37,6 +52,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrClassSymbolOrNull(classId: ClassId): IrClassSymbol? =
     context.findClassSymbol(fromFile = this, classId = classId)
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrClassSymbolOrNull(classId: ClassId): IrClassSymbol? =
     context.findClassSymbol(fromFile = null, classId = classId)

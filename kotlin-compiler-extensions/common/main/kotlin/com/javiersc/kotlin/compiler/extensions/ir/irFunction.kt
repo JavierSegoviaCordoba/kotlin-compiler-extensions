@@ -40,6 +40,11 @@ public inline fun IrFile.firstIrSimpleFunctionSymbol(
     callableId: CallableId
 ): IrSimpleFunctionSymbol = firstIrSimpleFunctionSymbolOrNull(callableId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrSimpleFunctionSymbol(callableId: CallableId): IrSimpleFunctionSymbol =
     firstIrSimpleFunctionSymbolOrNull(callableId)!!
@@ -55,6 +60,11 @@ public inline fun IrFile.firstIrSimpleFunctionSymbolOrNull(
         )
         .firstOrNull()
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrSimpleFunctionSymbolOrNull(
     callableId: CallableId
@@ -65,6 +75,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrFunctionSymbol(callableId: CallableId): IrFunctionSymbol =
     firstIrFunctionSymbolOrNull(callableId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrFunctionSymbol(callableId: CallableId): IrFunctionSymbol =
     firstIrFunctionSymbolOrNull(callableId)!!
@@ -75,6 +90,11 @@ public inline fun IrFile.firstIrFunctionSymbolOrNull(callableId: CallableId): Ir
         .findFunctionSymbols(fromFile = this@firstIrFunctionSymbolOrNull, callableId = callableId)
         .firstOrNull()
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrFunctionSymbolOrNull(callableId: CallableId): IrFunctionSymbol? =
     context.findFunctionSymbols(fromFile = null, callableId = callableId).firstOrNull()
@@ -83,6 +103,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrSimpleFunction(callableId: CallableId): IrSimpleFunction =
     firstIrSimpleFunctionOrNull(callableId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrSimpleFunction(callableId: CallableId): IrSimpleFunction =
     firstIrSimpleFunctionOrNull(callableId)!!
@@ -94,6 +119,11 @@ public inline fun IrFile.firstIrSimpleFunctionOrNull(callableId: CallableId): Ir
         .firstOrNull()
         ?.owner
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrSimpleFunctionOrNull(callableId: CallableId): IrSimpleFunction? =
     context.findFunctionSymbols(fromFile = null, callableId = callableId).firstOrNull()?.owner
@@ -102,6 +132,11 @@ context(context: IrPluginContext)
 public inline fun IrFile.firstIrFunction(callableId: CallableId): IrFunction =
     firstIrFunctionOrNull(callableId)!!
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrFunction(callableId: CallableId): IrFunction =
     firstIrFunctionOrNull(callableId)!!
@@ -113,6 +148,11 @@ public inline fun IrFile.firstIrFunctionOrNull(callableId: CallableId): IrFuncti
         .firstOrNull()
         ?.owner
 
+/**
+ * Meant for declarations from the standard library or from the libraries the compiler plugin needs.
+ * Since Kotlin 2.3.20 incremental compilation records the lookup in every compiled file, so for
+ * declarations from the compiled sources use the [IrFile] overload, which records it only there.
+ */
 context(context: IrPluginContext)
 public inline fun firstIrFunctionOrNull(callableId: CallableId): IrFunction? =
     context.findFunctionSymbols(fromFile = null, callableId = callableId).firstOrNull()?.owner
