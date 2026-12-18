@@ -1,0 +1,417 @@
+public final class com/javiersc/kotlin/compiler/extensions/core/CallableIdKt {
+	public static final fun toCallableId (Ljava/lang/String;)Lorg/jetbrains/kotlin/name/CallableId;
+	public static final fun toCallableId (Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/name/CallableId;
+	public static final fun toCallableId (Lorg/jetbrains/kotlin/name/FqName;)Lorg/jetbrains/kotlin/name/CallableId;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/core/ClassIdKt {
+	public static final fun toClassId (Ljava/lang/String;)Lorg/jetbrains/kotlin/name/ClassId;
+	public static final fun toClassId (Lorg/jetbrains/kotlin/name/FqName;)Lorg/jetbrains/kotlin/name/ClassId;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/core/FqNameKt {
+	public static final fun toFqName (Ljava/lang/String;)Lorg/jetbrains/kotlin/name/FqName;
+	public static final fun toFqName (Lkotlin/reflect/KClass;)Lorg/jetbrains/kotlin/name/FqName;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/core/NameKt {
+	public static final fun toName (Ljava/lang/String;)Lorg/jetbrains/kotlin/name/Name;
+	public static final fun toName (Lkotlin/reflect/KFunction;)Lorg/jetbrains/kotlin/name/Name;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeClassLikeType_pre25DevKt {
+	public static final fun coneClassLikeType (Lorg/jetbrains/kotlin/name/ClassId;[Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;Z)Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeKotlinTypeKt {
+	public static final fun getConeKotlinType (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;
+	public static final fun getConeKotlinTypeOrNull (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;
+	public static final fun isSubtypeOf (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;)Z
+	public static final fun toConeType (Lorg/jetbrains/kotlin/name/ClassId;[Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;)Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;
+	public static final fun toConeTypeWithTypeArgumentsArray (Lorg/jetbrains/kotlin/name/ClassId;[Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;)Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeKotlinTypeTreeNodeKt {
+	public static final fun getTreeNode (Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+	public static final fun toTreeNode (Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+}
+
+public abstract class com/javiersc/kotlin/compiler/extensions/fir/ConeNode {
+	public abstract fun getLookupTag ()Lorg/jetbrains/kotlin/fir/types/ConeClassifierLookupTag;
+	public abstract fun getType ()Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeNode$ClassLike : com/javiersc/kotlin/compiler/extensions/fir/ConeNode {
+	public fun <init> (Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;)V
+	public final fun component1 ()Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;
+	public final fun copy (Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;)Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$ClassLike;
+	public static synthetic fun copy$default (Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$ClassLike;Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;ILjava/lang/Object;)Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$ClassLike;
+	public fun equals (Ljava/lang/Object;)Z
+	public final fun getClassId ()Lorg/jetbrains/kotlin/name/ClassId;
+	public fun getLookupTag ()Lorg/jetbrains/kotlin/fir/types/ConeClassLikeLookupTag;
+	public synthetic fun getLookupTag ()Lorg/jetbrains/kotlin/fir/types/ConeClassifierLookupTag;
+	public fun getType ()Lorg/jetbrains/kotlin/fir/types/ConeClassLikeType;
+	public synthetic fun getType ()Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeNode$TypeParameter : com/javiersc/kotlin/compiler/extensions/fir/ConeNode {
+	public fun <init> (Lorg/jetbrains/kotlin/fir/types/ConeTypeParameterType;)V
+	public final fun component1 ()Lorg/jetbrains/kotlin/fir/types/ConeTypeParameterType;
+	public final fun copy (Lorg/jetbrains/kotlin/fir/types/ConeTypeParameterType;)Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$TypeParameter;
+	public static synthetic fun copy$default (Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$TypeParameter;Lorg/jetbrains/kotlin/fir/types/ConeTypeParameterType;ILjava/lang/Object;)Lcom/javiersc/kotlin/compiler/extensions/fir/ConeNode$TypeParameter;
+	public fun equals (Ljava/lang/Object;)Z
+	public fun getLookupTag ()Lorg/jetbrains/kotlin/fir/types/ConeClassifierLookupTag;
+	public synthetic fun getType ()Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;
+	public fun getType ()Lorg/jetbrains/kotlin/fir/types/ConeTypeParameterType;
+	public fun hashCode ()I
+	public fun toString ()Ljava/lang/String;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/ConeTypeParameterTypeKt {
+	public static final fun isTypeParameterType (Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;)Z
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirAnnotationKt {
+	public static final fun createFirAnnotation (Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/expressions/FirAnnotationArgumentMapping;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/fir/expressions/FirAnnotation;
+	public static synthetic fun createFirAnnotation$default (Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/expressions/FirAnnotationArgumentMapping;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/expressions/FirAnnotation;
+	public static final fun toFirAnnotation (Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/expressions/FirAnnotationArgumentMapping;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/fir/expressions/FirAnnotation;
+	public static synthetic fun toFirAnnotation$default (Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/expressions/FirAnnotationArgumentMapping;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/expressions/FirAnnotation;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirAnonymousFunctionExpressionKt {
+	public static final fun createFirAnonymousFunctionExpression (Lorg/jetbrains/kotlin/fir/declarations/FirAnonymousFunction;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/fir/expressions/FirAnonymousFunctionExpression;
+	public static synthetic fun createFirAnonymousFunctionExpression$default (Lorg/jetbrains/kotlin/fir/declarations/FirAnonymousFunction;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/expressions/FirAnonymousFunctionExpression;
+	public static final fun nothingFirAnonymousFunctionExpression (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;)Lorg/jetbrains/kotlin/fir/expressions/FirAnonymousFunctionExpression;
+	public static final fun nothingFirAnonymousFunctionExpression (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;)Lorg/jetbrains/kotlin/fir/expressions/FirAnonymousFunctionExpression;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirAnonymousFunctionKt {
+	public static final fun createFirAnonymousFunction (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/symbols/impl/FirAnonymousFunctionSymbol;ZZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/fir/declarations/FirAnonymousFunction;
+	public static synthetic fun createFirAnonymousFunction$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/symbols/impl/FirAnonymousFunctionSymbol;ZZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirAnonymousFunction;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirBasedSymbolKt {
+	public static final fun getHasOwner (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Z
+	public static final fun getName (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Lorg/jetbrains/kotlin/name/Name;
+	public static final fun getPackageFqName (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Lorg/jetbrains/kotlin/name/FqName;
+	public static final fun isFunction (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Z
+	public static final fun isNested (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Z
+	public static final fun isProperty (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Z
+	public static final fun isTopLevel (Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Z
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirConstructorKt {
+	public static final fun toPrimaryConstructor (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/symbols/impl/FirClassSymbol;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirConstructor;
+	public static final fun toPrimaryConstructor (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/symbols/impl/FirClassSymbol;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirConstructor;
+	public static synthetic fun toPrimaryConstructor$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/symbols/impl/FirClassSymbol;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirConstructor;
+	public static synthetic fun toPrimaryConstructor$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/symbols/impl/FirClassSymbol;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirConstructor;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirElementKt {
+	public static final fun render (Ljava/util/List;)Ljava/lang/String;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirEnumEntryDeserializedAccessExpressionKt {
+	public static final fun createFirEnumEntryDeserializedAccessExpression (Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/fir/expressions/FirEnumEntryDeserializedAccessExpression;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirFunctionCallKt {
+	public static final fun getNothingFirFunctionCall (Lorg/jetbrains/kotlin/fir/FirSession;)Lorg/jetbrains/kotlin/fir/expressions/FirFunctionCall;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirFunctionKt {
+	public static final fun nothingFirFunction (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;)Lorg/jetbrains/kotlin/fir/declarations/FirFunction;
+	public static final fun nothingFirFunction (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;)Lorg/jetbrains/kotlin/fir/declarations/FirFunction;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirLiteralExpressionKt {
+	public static final fun createFirLiteralExpression (Lorg/jetbrains/kotlin/types/ConstantValueKind;Ljava/lang/Object;Lorg/jetbrains/kotlin/KtSourceElement;Ljava/util/List;Z)Lorg/jetbrains/kotlin/fir/expressions/FirLiteralExpression;
+	public static synthetic fun createFirLiteralExpression$default (Lorg/jetbrains/kotlin/types/ConstantValueKind;Ljava/lang/Object;Lorg/jetbrains/kotlin/KtSourceElement;Ljava/util/List;ZILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/expressions/FirLiteralExpression;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirMemberDeclarationKt {
+	public static final fun getName (Lorg/jetbrains/kotlin/fir/declarations/FirMemberDeclaration;)Lorg/jetbrains/kotlin/name/Name;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirResolvedTypeRefKt {
+	public static final fun createFirResolvedTypeRef (Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/fir/types/FirResolvedTypeRef;
+	public static synthetic fun createFirResolvedTypeRef$default (Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/types/FirResolvedTypeRef;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirTreeNodeKt {
+	public static final fun getTreeNode (Lorg/jetbrains/kotlin/fir/FirElement;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+	public static final fun render (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/String;
+	public static final fun renderWithType (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/String;
+	public static final fun toFirTreeNode (Lorg/jetbrains/kotlin/fir/FirElement;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirTypeParameterRefKt {
+	public static final fun toFirTypeParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;ZLorg/jetbrains/kotlin/types/Variance;Lorg/jetbrains/kotlin/name/Name;)Lorg/jetbrains/kotlin/fir/declarations/FirTypeParameterRef;
+	public static final fun toFirTypeParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;ZLorg/jetbrains/kotlin/types/Variance;Lorg/jetbrains/kotlin/name/Name;)Lorg/jetbrains/kotlin/fir/declarations/FirTypeParameterRef;
+	public static synthetic fun toFirTypeParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;ZLorg/jetbrains/kotlin/types/Variance;Lorg/jetbrains/kotlin/name/Name;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirTypeParameterRef;
+	public static synthetic fun toFirTypeParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;ZLorg/jetbrains/kotlin/types/Variance;Lorg/jetbrains/kotlin/name/Name;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirTypeParameterRef;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirTypeRefKt {
+	public static final fun toClassId (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;)Lorg/jetbrains/kotlin/name/ClassId;
+	public static final fun toClassIdOrNull (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;)Lorg/jetbrains/kotlin/name/ClassId;
+	public static final fun toFirTypeRef (Lorg/jetbrains/kotlin/fir/symbols/impl/FirClassLikeSymbol;)Lorg/jetbrains/kotlin/fir/types/FirTypeRef;
+	public static final fun toFirTypeRef (Lorg/jetbrains/kotlin/name/ClassId;[Lorg/jetbrains/kotlin/fir/types/ConeTypeProjection;)Lorg/jetbrains/kotlin/fir/types/FirTypeRef;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirValueParameterKt {
+	public static final fun toValueParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun toValueParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun toValueParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun toValueParameter (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/ConeKotlinType;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameter$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun toValueParameterOrNull (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun toValueParameterOrNull (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameterOrNull$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/GeneratedDeclarationKey;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static synthetic fun toValueParameterOrNull$default (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/types/FirTypeRef;Lorg/jetbrains/kotlin/fir/declarations/FirDeclarationOrigin;Lorg/jetbrains/kotlin/fir/symbols/impl/FirFunctionSymbol;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lorg/jetbrains/kotlin/fir/declarations/FirValueParameter;
+	public static final fun valueParameters (Lorg/jetbrains/kotlin/fir/FirSession;Lorg/jetbrains/kotlin/fir/symbols/FirBasedSymbol;)Ljava/util/List;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/fir/FirValueParameterSymbol_post2220DevKt {
+	public static final fun firValueParameterSymbol (Lorg/jetbrains/kotlin/name/Name;)Lorg/jetbrains/kotlin/fir/symbols/impl/FirValueParameterSymbol;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/DeclarationIrBuilderKt {
+	public static final fun DeclarationIrBuilder (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrSymbolOwner;)Lorg/jetbrains/kotlin/backend/common/lower/DeclarationIrBuilder;
+	public static final fun DeclarationIrBuilder (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/symbols/IrSymbol;)Lorg/jetbrains/kotlin/backend/common/lower/DeclarationIrBuilder;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrBlockBodyKt {
+	public static final fun createIrBlockBody (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;II)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+	public static final fun createIrBlockBody (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILjava/util/List;)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+	public static final fun createIrBlockBody (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+	public static synthetic fun createIrBlockBody$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IIILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+	public static synthetic fun createIrBlockBody$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILjava/util/List;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+	public static synthetic fun createIrBlockBody$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrBlockBody;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrCallKt {
+	public static final fun argumentsMap (Lorg/jetbrains/kotlin/ir/expressions/IrCall;)Ljava/util/Map;
+	public static final fun getContextParameterArguments (Lorg/jetbrains/kotlin/ir/expressions/IrCall;)Ljava/util/List;
+	public static final fun getDispatchReceiverArgument (Lorg/jetbrains/kotlin/ir/expressions/IrCall;)Lorg/jetbrains/kotlin/ir/expressions/IrExpression;
+	public static final fun getExtensionReceiverArgument (Lorg/jetbrains/kotlin/ir/expressions/IrCall;)Lorg/jetbrains/kotlin/ir/expressions/IrExpression;
+	public static final fun getRegularArguments (Lorg/jetbrains/kotlin/ir/expressions/IrCall;)Ljava/util/List;
+	public static final fun toIrCall (Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;IILorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrCall;
+	public static synthetic fun toIrCall$default (Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;IILorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrCall;
+	public static final fun toIrConstructorCall (Lorg/jetbrains/kotlin/ir/declarations/IrConstructor;IILorg/jetbrains/kotlin/ir/symbols/IrConstructorSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrConstructorCall;
+	public static synthetic fun toIrConstructorCall$default (Lorg/jetbrains/kotlin/ir/declarations/IrConstructor;IILorg/jetbrains/kotlin/ir/symbols/IrConstructorSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrConstructorCall;
+	public static final fun toIrExpression (Lorg/jetbrains/kotlin/ir/declarations/IrDeclaration;)Lorg/jetbrains/kotlin/ir/expressions/IrExpression;
+	public static final fun toIrFunctionAccessExpression (Lorg/jetbrains/kotlin/ir/declarations/IrDeclaration;IILorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;
+	public static final fun toIrFunctionAccessExpression (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;IILorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;
+	public static synthetic fun toIrFunctionAccessExpression$default (Lorg/jetbrains/kotlin/ir/declarations/IrDeclaration;IILorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;
+	public static synthetic fun toIrFunctionAccessExpression$default (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;IILorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/descriptors/SourceElement;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind : java/lang/Enum {
+	public static final field AnnotationClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field Class Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field Companion Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind$Companion;
+	public static final field CompanionObject Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field DataClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field DataObject Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field EnumClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field EnumEntry Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field ExpectAnnotationClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field ExpectClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field ExpectInterface Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field FunInterface Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field InnerClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field Interface Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field Object Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static final field ValueClass Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static fun getEntries ()Lkotlin/enums/EnumEntries;
+	public fun toString ()Ljava/lang/String;
+	public static fun valueOf (Ljava/lang/String;)Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+	public static fun values ()[Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind$Companion {
+	public final fun from (Lorg/jetbrains/kotlin/ir/declarations/IrClass;)Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrClassKt {
+	public static final fun firstIrClass (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/declarations/IrClass;
+	public static final fun firstIrClass (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/declarations/IrClass;
+	public static final fun firstIrClassOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/declarations/IrClass;
+	public static final fun firstIrClassOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/declarations/IrClass;
+	public static final fun firstIrClassSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;
+	public static final fun firstIrClassSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;
+	public static final fun firstIrClassSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;
+	public static final fun firstIrClassSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;
+	public static final fun getExhaustiveKind (Lorg/jetbrains/kotlin/ir/declarations/IrClass;)Lcom/javiersc/kotlin/compiler/extensions/ir/IrClassExhaustiveKind;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrConstKt {
+	public static final fun toIrConst (Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lorg/jetbrains/kotlin/ir/types/IrType;II)Lorg/jetbrains/kotlin/ir/expressions/IrConst;
+	public static synthetic fun toIrConst$default (Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lorg/jetbrains/kotlin/ir/types/IrType;IIILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrConst;
+	public static final fun toIrConstOrNull (Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lorg/jetbrains/kotlin/ir/types/IrType;II)Lorg/jetbrains/kotlin/ir/expressions/IrConst;
+	public static synthetic fun toIrConstOrNull$default (Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lorg/jetbrains/kotlin/ir/types/IrType;IIILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrConst;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrElementKt {
+	public static final fun dump (Ljava/lang/Iterable;)Ljava/lang/String;
+	public static final fun dumpKotlinLike (Ljava/lang/Iterable;)Ljava/lang/String;
+	public static final fun getContextParameters (Lorg/jetbrains/kotlin/ir/IrElement;)Ljava/util/List;
+	public static final fun hasAnnotation (Lorg/jetbrains/kotlin/ir/IrElement;Lorg/jetbrains/kotlin/name/FqName;)Z
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrExpressionBodyKt {
+	public static final fun createExpressionBody (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/expressions/IrExpression;)Lorg/jetbrains/kotlin/ir/expressions/IrExpressionBody;
+	public static synthetic fun createExpressionBody$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/expressions/IrExpression;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrExpressionBody;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrFieldKt {
+	public static final fun createIrField (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;Lorg/jetbrains/kotlin/ir/symbols/IrFieldSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ZZZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrField;
+	public static synthetic fun createIrField$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;Lorg/jetbrains/kotlin/ir/symbols/IrFieldSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ZZZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrField;
+	public static final fun toIrField (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;Lorg/jetbrains/kotlin/ir/symbols/IrFieldSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ZZZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrField;
+	public static synthetic fun toIrField$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;Lorg/jetbrains/kotlin/ir/symbols/IrFieldSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ZZZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrField;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrFunctionAccessExpressionKt {
+	public static final fun getAnnotations (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;)Ljava/util/List;
+	public static final fun getCallableId (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;)Lorg/jetbrains/kotlin/name/CallableId;
+	public static final fun getExtensionReceiver (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;)Lorg/jetbrains/kotlin/ir/expressions/IrExpression;
+	public static final fun getName (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;)Lorg/jetbrains/kotlin/name/Name;
+	public static final fun getPackageFqName (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionAccessExpression;)Lorg/jetbrains/kotlin/name/FqName;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrFunctionExpressionKt {
+	public static final fun createIrFunctionExpression (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionExpression;
+	public static synthetic fun createIrFunctionExpression$default (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrFunctionExpression;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrFunctionKt {
+	public static final fun createDefaultPropertyAccessor (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static synthetic fun createDefaultPropertyAccessor$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Ljava/lang/String;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun createGetterIrSimpleFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/Name;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static synthetic fun createGetterIrSimpleFunction$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/Name;Lkotlin/jvm/functions/Function1;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun createLambdaIrSimpleFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;ZZLorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/descriptors/Modality;Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;ZZZZZLorg/jetbrains/kotlin/serialization/deserialization/descriptors/DeserializedContainerSource;ZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static synthetic fun createLambdaIrSimpleFunction$default (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/descriptors/DescriptorVisibility;ZZLorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/descriptors/Modality;Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;ZZZZZLorg/jetbrains/kotlin/serialization/deserialization/descriptors/DeserializedContainerSource;ZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun firstIrFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrFunction;
+	public static final fun firstIrFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrFunction;
+	public static final fun firstIrFunctionOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrFunction;
+	public static final fun firstIrFunctionOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrFunction;
+	public static final fun firstIrFunctionSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;
+	public static final fun firstIrFunctionSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;
+	public static final fun firstIrFunctionSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;
+	public static final fun firstIrFunctionSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrFunctionSymbol;
+	public static final fun firstIrSimpleFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun firstIrSimpleFunction (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun firstIrSimpleFunctionOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun firstIrSimpleFunctionOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/declarations/IrSimpleFunction;
+	public static final fun firstIrSimpleFunctionSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;
+	public static final fun firstIrSimpleFunctionSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;
+	public static final fun firstIrSimpleFunctionSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;
+	public static final fun firstIrSimpleFunctionSymbolOrNull (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/name/CallableId;)Lorg/jetbrains/kotlin/ir/symbols/IrSimpleFunctionSymbol;
+	public static final fun getContextParameters (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;)Ljava/util/List;
+	public static final fun getDispatchReceiver (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;)Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;
+	public static final fun getExtensionReceiver (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;)Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;
+	public static final fun getRegularParameters (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;)Ljava/util/List;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrGetEnumValueKt {
+	public static final fun toIrGetEnumValue (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrEnumEntry;)Lorg/jetbrains/kotlin/ir/expressions/IrGetEnumValue;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrGetObjectValueKt {
+	public static final fun toIrGetObjectValue (Lorg/jetbrains/kotlin/ir/declarations/IrClass;IILorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;)Lorg/jetbrains/kotlin/ir/expressions/IrGetObjectValue;
+	public static synthetic fun toIrGetObjectValue$default (Lorg/jetbrains/kotlin/ir/declarations/IrClass;IILorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrGetObjectValue;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrGetValueKt {
+	public static final fun createIrGetValue (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+	public static synthetic fun createIrGetValue$default (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+	public static final fun toIrGetValue (Lorg/jetbrains/kotlin/ir/declarations/IrClass;IILorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+	public static final fun toIrGetValue (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;IILorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+	public static synthetic fun toIrGetValue$default (Lorg/jetbrains/kotlin/ir/declarations/IrClass;IILorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+	public static synthetic fun toIrGetValue$default (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;IILorg/jetbrains/kotlin/ir/symbols/IrValueSymbol;Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/expressions/IrStatementOrigin;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrMemberAccessExpressionKt {
+	public static final fun getExtensionReceiverArgument (Lorg/jetbrains/kotlin/ir/expressions/IrMemberAccessExpression;)Lorg/jetbrains/kotlin/ir/expressions/IrExpression;
+	public static final fun getExtensionReceiverIndex (Lorg/jetbrains/kotlin/ir/expressions/IrMemberAccessExpression;)I
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrPluginContext_pre2320DevKt {
+	public static final fun findClassSymbol (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/ClassId;)Lorg/jetbrains/kotlin/ir/symbols/IrClassSymbol;
+	public static final fun findFunctionSymbols (Lorg/jetbrains/kotlin/backend/common/extensions/IrPluginContext;Lorg/jetbrains/kotlin/ir/declarations/IrFile;Lorg/jetbrains/kotlin/name/CallableId;)Ljava/util/Collection;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrReturnKt {
+	public static final fun copyIrReturn (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;Lorg/jetbrains/kotlin/ir/expressions/IrExpression;)Lorg/jetbrains/kotlin/ir/expressions/IrReturn;
+	public static final fun createIrReturn (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/symbols/IrReturnTargetSymbol;Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/expressions/IrReturn;
+	public static synthetic fun createIrReturn$default (IILorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/symbols/IrReturnTargetSymbol;Lorg/jetbrains/kotlin/ir/expressions/IrExpression;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/expressions/IrReturn;
+	public static final fun getIrReturn (Lorg/jetbrains/kotlin/ir/declarations/IrFunction;)Lorg/jetbrains/kotlin/ir/expressions/IrReturn;
+	public static final fun getIrReturn (Lorg/jetbrains/kotlin/ir/expressions/IrFunctionExpression;)Lorg/jetbrains/kotlin/ir/expressions/IrReturn;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTreeNodeKt {
+	public static final fun dump (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/String;
+	public static final fun dumpKotlinLike (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/String;
+	public static final fun getIrFile (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Lorg/jetbrains/kotlin/ir/declarations/IrFile;
+	public static final fun getLineNumber (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/Integer;
+	public static final fun getParentIrClass (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Lorg/jetbrains/kotlin/ir/declarations/IrClass;
+	public static final fun getParentIrDeclaration (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Lorg/jetbrains/kotlin/ir/declarations/IrDeclaration;
+	public static final fun getParentIrDeclarationWithName (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Lorg/jetbrains/kotlin/ir/declarations/IrDeclarationWithName;
+	public static final fun getParentIrFunction (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Lorg/jetbrains/kotlin/ir/declarations/IrFunction;
+	public static final fun getTreeNode (Lorg/jetbrains/kotlin/ir/IrElement;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+	public static final fun render (Lcom/javiersc/kotlin/stdlib/tree/TreeNode;)Ljava/lang/String;
+	public static final fun toIrTreeNode (Lorg/jetbrains/kotlin/ir/IrElement;)Lcom/javiersc/kotlin/stdlib/tree/TreeNode;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTypeArgumentKt {
+	public static final fun dumpKotlinLike (Ljava/lang/Iterable;)Ljava/lang/String;
+	public static final fun getIrType (Lorg/jetbrains/kotlin/ir/types/IrTypeArgument;)Lorg/jetbrains/kotlin/ir/types/IrType;
+	public static final fun getType (Lorg/jetbrains/kotlin/ir/types/IrTypeArgument;)Lorg/jetbrains/kotlin/ir/types/IrType;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTypeKt {
+	public static final fun dumpKotlinLike (Ljava/lang/Iterable;)Ljava/lang/String;
+	public static final fun getIrType (Lorg/jetbrains/kotlin/ir/IrElement;)Lorg/jetbrains/kotlin/ir/types/IrType;
+	public static final fun substituteOrSelf (Lorg/jetbrains/kotlin/ir/types/IrType;Ljava/util/Map;)Lorg/jetbrains/kotlin/ir/types/IrType;
+	public static final fun substituteOrSelf (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrTypeParametersContainer;Lorg/jetbrains/kotlin/ir/declarations/IrTypeParametersContainer;)Lorg/jetbrains/kotlin/ir/types/IrType;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTypeParameterKt {
+	public static final fun getTypeParameters (Lorg/jetbrains/kotlin/ir/IrElement;)Ljava/util/List;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTypeParameterSymbolKt {
+	public static final fun getTypeParameterSymbols (Lorg/jetbrains/kotlin/ir/IrElement;)Ljava/util/List;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrTypeProjectionKt {
+	public static final fun toIrTypeProjection (Lorg/jetbrains/kotlin/ir/types/IrSimpleType;Lorg/jetbrains/kotlin/types/Variance;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+	public static final fun toIrTypeProjection (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/types/Variance;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+	public static synthetic fun toIrTypeProjection$default (Lorg/jetbrains/kotlin/ir/types/IrSimpleType;Lorg/jetbrains/kotlin/types/Variance;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+	public static synthetic fun toIrTypeProjection$default (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/types/Variance;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+	public static final fun toIrTypeProjectionOrNull (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/types/Variance;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+	public static synthetic fun toIrTypeProjectionOrNull$default (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/types/Variance;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/types/IrTypeProjection;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrValueParameterKt {
+	public static final fun isContextParameter (Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;)Z
+	public static final fun isDispatchReceiver (Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;)Z
+	public static final fun isExtensionReceiver (Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;)Z
+	public static final fun isRegular (Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;)Z
+	public static final fun toIrGetValue (Lorg/jetbrains/kotlin/ir/declarations/IrValueParameter;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+}
+
+public final class com/javiersc/kotlin/compiler/extensions/ir/IrVariableKt {
+	public static final fun createIrVariable (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/ir/declarations/IrDeclarationParent;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;ZZZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrVariable;
+	public static final fun createIrVariable (Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrDeclarationParent;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;ZZZLkotlin/jvm/functions/Function1;)Lorg/jetbrains/kotlin/ir/declarations/IrVariable;
+	public static synthetic fun createIrVariable$default (Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/ir/declarations/IrDeclarationParent;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;ZZZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrVariable;
+	public static synthetic fun createIrVariable$default (Lorg/jetbrains/kotlin/name/Name;Lorg/jetbrains/kotlin/ir/types/IrType;Lorg/jetbrains/kotlin/ir/declarations/IrDeclarationParent;IILorg/jetbrains/kotlin/ir/declarations/IrDeclarationOrigin;ZZZLkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lorg/jetbrains/kotlin/ir/declarations/IrVariable;
+	public static final fun toIrGetValue (Lorg/jetbrains/kotlin/ir/declarations/IrVariable;)Lorg/jetbrains/kotlin/ir/expressions/IrGetValue;
+}
+

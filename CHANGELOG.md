@@ -4,19 +4,29 @@
 
 ### Added
 
+- support for several Kotlin versions (2.2.0 and later) in one release
+
 ### Changed
+
+- `com.javiersc.kotlin.compiler.extensions.common` package to `com.javiersc.kotlin.compiler.extensions.core`
 
 ### Deprecated
 
+- `IrFunctionAccessExpression.extensionReceiver` in favor of `extensionReceiverArgument`
+
 ### Fixed
 
+- `extensionReceiverArgument` throws instead of returning `null` without extension receiver
+
 ### Removed
+
+- `kotlin-compiler-test-extensions`
 
 ### Updated
 
 - `org.jetbrains.kotlin:kotlin-gradle-plugin -> 2.5.0`
-- `com.javiersc.hubdle:hubdle-version-catalog -> 0.16.0`
-- `com.javiersc.hubdle:com.javiersc.hubdle.gradle.plugin -> 0.21.0`
+- `com.javiersc.hubdle:hubdle-version-catalog -> 0.16.2`
+- `com.javiersc.hubdle:com.javiersc.hubdle.gradle.plugin -> 0.25.0`
 - `gradle -> 9.9.3`
 
 ## [0.17.0+2.4.20] - 2026-09-14

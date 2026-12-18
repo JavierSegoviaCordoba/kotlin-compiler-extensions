@@ -1,0 +1,69 @@
+FILE: errors.kt
+    package com.javiersc.kotlin.compiler.extensions.playground
+
+    public abstract interface Animal : R|kotlin/Any| {
+        public abstract val name: R|kotlin/String|
+            public get(): R|kotlin/String|
+
+        public abstract fun sound(): R|kotlin/String|
+
+    }
+    public final class Dog : R|com/javiersc/kotlin/compiler/extensions/playground/Animal| {
+        public constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Dog| {
+            super<R|kotlin/Any|>()
+        }
+
+        public open override val name: R|kotlin/String| = String(Dog)
+            public get(): R|kotlin/String|
+
+    }
+    public sealed interface Shape : R|kotlin/Any| {
+    }
+    public final class Circle : R|com/javiersc/kotlin/compiler/extensions/playground/Shape| {
+        public constructor(radius: R|kotlin/Double|): R|com/javiersc/kotlin/compiler/extensions/playground/Circle| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val radius: R|kotlin/Double| = R|<local>/radius|
+            public get(): R|kotlin/Double|
+
+    }
+    public final class Square : R|com/javiersc/kotlin/compiler/extensions/playground/Shape| {
+        public constructor(side: R|kotlin/Double|): R|com/javiersc/kotlin/compiler/extensions/playground/Square| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val side: R|kotlin/Double| = R|<local>/side|
+            public get(): R|kotlin/Double|
+
+    }
+    public final class Counter : R|kotlin/Any| {
+        public constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Counter| {
+            super<R|kotlin/Any|>()
+        }
+
+        private final var count: R|kotlin/Int| = Int(0)
+            private get(): R|kotlin/Int|
+            private set(value: R|kotlin/Int|): R|kotlin/Unit|
+
+        public final val total: R|kotlin/Int| = Int(0)
+            public get(): R|kotlin/Int|
+
+    }
+    public final fun area(shape: R|com/javiersc/kotlin/compiler/extensions/playground/Shape|): R|kotlin/Double| {
+        ^area when (lval <when-subject>: R|com/javiersc/kotlin/compiler/extensions/playground/Shape| = R|<local>/shape|) {
+            ($subj$ is R|com/javiersc/kotlin/compiler/extensions/playground/Circle|) ->  {
+                Double(3.14).R|kotlin/Double.times|(R|<local>/shape|.R|com/javiersc/kotlin/compiler/extensions/playground/Circle.radius|).R|kotlin/Double.times|(R|<local>/shape|.R|com/javiersc/kotlin/compiler/extensions/playground/Circle.radius|)
+            }
+        }
+
+    }
+    public final fun errors(nullableName: R|kotlin/String?|): R|kotlin/Unit| {
+        lval count: R|kotlin/Int| = String(one)
+        lval length: R|kotlin/Int| = R|<local>/nullableName|.R|kotlin/String.length<Inapplicable(UNSAFE_CALL): kotlin/String.length>#|
+        lval counter: R|com/javiersc/kotlin/compiler/extensions/playground/Counter| = R|com/javiersc/kotlin/compiler/extensions/playground/Counter.Counter|()
+        R|<local>/counter|.R|com/javiersc/kotlin/compiler/extensions/playground/Counter.count<HIDDEN: com/javiersc/kotlin/compiler/extensions/playground/Counter.count is invisible>#| = Int(1)
+        R|<local>/counter|.R|com/javiersc/kotlin/compiler/extensions/playground/Counter.total| = Int(2)
+        <Unresolved name: unknownFunction>#()
+        R|com/javiersc/kotlin/compiler/extensions/playground/area<Inapplicable(INAPPLICABLE): com/javiersc/kotlin/compiler/extensions/playground/area>#|(Int(42))
+    }

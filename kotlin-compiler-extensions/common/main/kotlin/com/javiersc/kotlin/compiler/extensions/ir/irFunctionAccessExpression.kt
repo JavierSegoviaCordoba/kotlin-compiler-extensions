@@ -1,0 +1,31 @@
+@file:Suppress("NOTHING_TO_INLINE")
+
+package com.javiersc.kotlin.compiler.extensions.ir
+
+import org.jetbrains.kotlin.ir.expressions.IrConstructorCall
+import org.jetbrains.kotlin.ir.expressions.IrExpression
+import org.jetbrains.kotlin.ir.expressions.IrFunctionAccessExpression
+import org.jetbrains.kotlin.ir.util.kotlinFqName
+import org.jetbrains.kotlin.name.CallableId
+import org.jetbrains.kotlin.name.FqName
+import org.jetbrains.kotlin.name.Name
+
+public inline val IrFunctionAccessExpression.callableId: CallableId
+    get() = CallableId(packageFqName, name)
+
+public inline val IrFunctionAccessExpression.packageFqName: FqName
+    get() = symbol.owner.kotlinFqName.parent()
+
+public inline val IrFunctionAccessExpression.name: Name
+    get() = symbol.owner.name
+
+public inline val IrFunctionAccessExpression.annotations: List<IrConstructorCall>
+    get() = symbol.owner.annotations
+
+@Suppress("EXTENSION_SHADOWED_BY_MEMBER")
+@Deprecated(
+    message = "Use `extensionReceiverArgument`, the compiler member shadows this before Kotlin 2.4",
+    replaceWith = ReplaceWith("extensionReceiverArgument"),
+)
+public val IrFunctionAccessExpression.extensionReceiver: IrExpression?
+    get() = extensionReceiverArgument

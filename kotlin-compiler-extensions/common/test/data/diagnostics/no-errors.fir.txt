@@ -1,0 +1,116 @@
+FILE: no-errors.kt
+    package com.javiersc.kotlin.compiler.extensions.playground
+
+    public abstract interface Repository<T> : R|kotlin/Any| {
+        public abstract fun findAll(): R|kotlin/collections/List<T>|
+
+        public abstract fun findById(id: R|kotlin/Int|): R|T?|
+
+    }
+    public final data class User : R|kotlin/Any| {
+        public constructor(id: R|kotlin/Int|, name: R|kotlin/String|, email: R|kotlin/String?|): R|com/javiersc/kotlin/compiler/extensions/playground/User| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val id: R|kotlin/Int| = R|<local>/id|
+            public get(): R|kotlin/Int|
+
+        public final val name: R|kotlin/String| = R|<local>/name|
+            public get(): R|kotlin/String|
+
+        public final val email: R|kotlin/String?| = R|<local>/email|
+            public get(): R|kotlin/String?|
+
+        public final operator fun component1(): R|kotlin/Int|
+
+        public final operator fun component2(): R|kotlin/String|
+
+        public final operator fun component3(): R|kotlin/String?|
+
+        public final fun copy(id: R|kotlin/Int| = this@R|com/javiersc/kotlin/compiler/extensions/playground/User|.R|com/javiersc/kotlin/compiler/extensions/playground/User.id|, name: R|kotlin/String| = this@R|com/javiersc/kotlin/compiler/extensions/playground/User|.R|com/javiersc/kotlin/compiler/extensions/playground/User.name|, email: R|kotlin/String?| = this@R|com/javiersc/kotlin/compiler/extensions/playground/User|.R|com/javiersc/kotlin/compiler/extensions/playground/User.email|): R|com/javiersc/kotlin/compiler/extensions/playground/User|
+
+    }
+    public final class InMemoryUserRepository : R|com/javiersc/kotlin/compiler/extensions/playground/Repository<com/javiersc/kotlin/compiler/extensions/playground/User>| {
+        public constructor(users: R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/User>|): R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository| {
+            super<R|kotlin/Any|>()
+        }
+
+        private final val users: R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/User>| = R|<local>/users|
+            private get(): R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/User>|
+
+        public open override fun findAll(): R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/User>| {
+            ^findAll this@R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository|.R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository.users|
+        }
+
+        public open override fun findById(id: R|kotlin/Int|): R|com/javiersc/kotlin/compiler/extensions/playground/User?| {
+            ^findById this@R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository|.R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository.users|.R|kotlin/collections/firstOrNull|<R|com/javiersc/kotlin/compiler/extensions/playground/User|>(<L> = firstOrNull@fun <anonymous>(it: R|com/javiersc/kotlin/compiler/extensions/playground/User|): R|kotlin/Boolean| <inline=Inline, kind=UNKNOWN>  {
+                ^ ==(R|<local>/it|.R|com/javiersc/kotlin/compiler/extensions/playground/User.id|, R|<local>/id|)
+            }
+            )
+        }
+
+    }
+    public sealed class Event : R|kotlin/Any| {
+        protected constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Event| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final data class Created : R|com/javiersc/kotlin/compiler/extensions/playground/Event| {
+            public constructor(user: R|com/javiersc/kotlin/compiler/extensions/playground/User|): R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Event|>()
+            }
+
+            public final val user: R|com/javiersc/kotlin/compiler/extensions/playground/User| = R|<local>/user|
+                public get(): R|com/javiersc/kotlin/compiler/extensions/playground/User|
+
+            public final operator fun component1(): R|com/javiersc/kotlin/compiler/extensions/playground/User|
+
+            public final fun copy(user: R|com/javiersc/kotlin/compiler/extensions/playground/User| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created.user|): R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created|
+
+        }
+
+        public final data class Deleted : R|com/javiersc/kotlin/compiler/extensions/playground/Event| {
+            public constructor(id: R|kotlin/Int|): R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Event|>()
+            }
+
+            public final val id: R|kotlin/Int| = R|<local>/id|
+                public get(): R|kotlin/Int|
+
+            public final operator fun component1(): R|kotlin/Int|
+
+            public final fun copy(id: R|kotlin/Int| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted.id|): R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted|
+
+        }
+
+        public final data object Cleared : R|com/javiersc/kotlin/compiler/extensions/playground/Event| {
+            private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Event.Cleared| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Event|>()
+            }
+
+        }
+
+    }
+    public final fun describe(event: R|com/javiersc/kotlin/compiler/extensions/playground/Event|): R|kotlin/String| {
+        ^describe when (lval <when-subject>: R|com/javiersc/kotlin/compiler/extensions/playground/Event| = R|<local>/event|) {
+            ($subj$ is R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created|) ->  {
+                <strcat>(String(Created ), R|<local>/event|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created.user|.R|com/javiersc/kotlin/compiler/extensions/playground/User.name|)
+            }
+            ($subj$ is R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted|) ->  {
+                <strcat>(String(Deleted ), R|<local>/event|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted.id|)
+            }
+            ==($subj$, Q|com/javiersc/kotlin/compiler/extensions/playground/Event.Cleared|) ->  {
+                String(Cleared)
+            }
+        }
+
+    }
+    public final fun R|com/javiersc/kotlin/compiler/extensions/playground/User|.domain(): R|kotlin/String?| {
+        ^domain this@R|com/javiersc/kotlin/compiler/extensions/playground/domain|.R|com/javiersc/kotlin/compiler/extensions/playground/User.email|?.{ $subj$.R|kotlin/text/substringAfter|(Char(@)) }
+    }
+    public final fun noErrors(): R|kotlin/collections/List<kotlin/String>| {
+        lval repository: R|com/javiersc/kotlin/compiler/extensions/playground/Repository<com/javiersc/kotlin/compiler/extensions/playground/User>| = R|com/javiersc/kotlin/compiler/extensions/playground/InMemoryUserRepository.InMemoryUserRepository|(R|kotlin/collections/listOf|<R|com/javiersc/kotlin/compiler/extensions/playground/User|>(vararg(R|com/javiersc/kotlin/compiler/extensions/playground/User.User|(Int(1), String(Ada), String(ada@kotlinlang.org)), R|com/javiersc/kotlin/compiler/extensions/playground/User.User|(Int(2), String(Alan), Null(null)))))
+        lval domains: R|kotlin/collections/List<kotlin/String>| = R|<local>/repository|.R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Repository.findAll: R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/User>|>|().R|kotlin/collections/mapNotNull|<R|com/javiersc/kotlin/compiler/extensions/playground/User|, R|kotlin/String|>(Q|com/javiersc/kotlin/compiler/extensions/playground/User|::R|com/javiersc/kotlin/compiler/extensions/playground/domain|)
+        lval events: R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/Event>| = R|kotlin/collections/listOf|<R|com/javiersc/kotlin/compiler/extensions/playground/Event|>(vararg(Q|com/javiersc/kotlin/compiler/extensions/playground/Event|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Created.Created|(R|<local>/repository|.R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Repository.findById: R|com/javiersc/kotlin/compiler/extensions/playground/User?|>|(Int(1))!!), Q|com/javiersc/kotlin/compiler/extensions/playground/Event|.R|com/javiersc/kotlin/compiler/extensions/playground/Event.Deleted.Deleted|(Int(2))))
+        ^noErrors R|<local>/domains|.R|kotlin/collections/plus|<R|kotlin/String|>(R|<local>/events|.R|kotlin/collections/map|<R|com/javiersc/kotlin/compiler/extensions/playground/Event|, R|kotlin/String|>(::R|com/javiersc/kotlin/compiler/extensions/playground/describe|)).R|kotlin/collections/plus|<R|kotlin/String|>(R|com/javiersc/kotlin/compiler/extensions/playground/describe|(Q|com/javiersc/kotlin/compiler/extensions/playground/Event.Cleared|))
+    }

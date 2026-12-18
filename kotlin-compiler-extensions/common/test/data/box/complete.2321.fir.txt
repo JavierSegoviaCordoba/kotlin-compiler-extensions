@@ -1,0 +1,236 @@
+FILE: complete.kt
+    package com.javiersc.kotlin.compiler.extensions.playground
+
+    public abstract interface Shape : R|kotlin/Any| {
+        public abstract val area: R|kotlin/Double|
+            public get(): R|kotlin/Double|
+
+    }
+    public final data class Rectangle : R|com/javiersc/kotlin/compiler/extensions/playground/Shape| {
+        public constructor(width: R|kotlin/Double|, height: R|kotlin/Double|): R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val width: R|kotlin/Double| = R|<local>/width|
+            public get(): R|kotlin/Double|
+
+        public final val height: R|kotlin/Double| = R|<local>/height|
+            public get(): R|kotlin/Double|
+
+        public open override val area: R|kotlin/Double|
+            public get(): R|kotlin/Double| {
+                ^ this@R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.width|.R|kotlin/Double.times|(this@R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.height|)
+            }
+
+        public final operator fun component1(): R|kotlin/Double|
+
+        public final operator fun component2(): R|kotlin/Double|
+
+        public final fun copy(width: R|kotlin/Double| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.width|, height: R|kotlin/Double| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.height|): R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle|
+
+    }
+    public final data class Square : R|com/javiersc/kotlin/compiler/extensions/playground/Shape| {
+        public constructor(side: R|kotlin/Double|): R|com/javiersc/kotlin/compiler/extensions/playground/Square| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val side: R|kotlin/Double| = R|<local>/side|
+            public get(): R|kotlin/Double|
+
+        public open override val area: R|kotlin/Double|
+            public get(): R|kotlin/Double| {
+                ^ this@R|com/javiersc/kotlin/compiler/extensions/playground/Square|.R|com/javiersc/kotlin/compiler/extensions/playground/Square.side|.R|kotlin/Double.times|(this@R|com/javiersc/kotlin/compiler/extensions/playground/Square|.R|com/javiersc/kotlin/compiler/extensions/playground/Square.side|)
+            }
+
+        public final operator fun component1(): R|kotlin/Double|
+
+        public final fun copy(side: R|kotlin/Double| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Square|.R|com/javiersc/kotlin/compiler/extensions/playground/Square.side|): R|com/javiersc/kotlin/compiler/extensions/playground/Square|
+
+    }
+    public sealed interface Result<out T> : R|kotlin/Any| {
+        public final data class Success<T> : R|com/javiersc/kotlin/compiler/extensions/playground/Result<T>| {
+            public constructor<T>(value: R|T|): R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success<T>| {
+                super<R|kotlin/Any|>()
+            }
+
+            public final val value: R|T| = R|<local>/value|
+                public get(): R|T|
+
+            public final operator fun component1(): R|T|
+
+            public final fun copy(value: R|T| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success|.R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success.value|): R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success<T>|
+
+        }
+
+        public final data class Failure : R|com/javiersc/kotlin/compiler/extensions/playground/Result<kotlin/Nothing>| {
+            public constructor(message: R|kotlin/String|): R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure| {
+                super<R|kotlin/Any|>()
+            }
+
+            public final val message: R|kotlin/String| = R|<local>/message|
+                public get(): R|kotlin/String|
+
+            public final operator fun component1(): R|kotlin/String|
+
+            public final fun copy(message: R|kotlin/String| = this@R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure|.R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure.message|): R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure|
+
+        }
+
+    }
+    public final enum class Color : R|kotlin/Enum<com/javiersc/kotlin/compiler/extensions/playground/Color>| {
+        private constructor(hex: R|kotlin/String|): R|com/javiersc/kotlin/compiler/extensions/playground/Color| {
+            super<R|kotlin/Enum<com/javiersc/kotlin/compiler/extensions/playground/Color>|>()
+        }
+
+        public final val hex: R|kotlin/String| = R|<local>/hex|
+            public get(): R|kotlin/String|
+
+        public final static enum entry Red: R|com/javiersc/kotlin/compiler/extensions/playground/Color| = object : R|com/javiersc/kotlin/compiler/extensions/playground/Color| {
+            private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/<anonymous>| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Color|>(String(#FF0000))
+            }
+
+        }
+
+        public final static enum entry Green: R|com/javiersc/kotlin/compiler/extensions/playground/Color| = object : R|com/javiersc/kotlin/compiler/extensions/playground/Color| {
+            private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/<anonymous>| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Color|>(String(#00FF00))
+            }
+
+        }
+
+        public final static enum entry Blue: R|com/javiersc/kotlin/compiler/extensions/playground/Color| = object : R|com/javiersc/kotlin/compiler/extensions/playground/Color| {
+            private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/<anonymous>| {
+                super<R|com/javiersc/kotlin/compiler/extensions/playground/Color|>(String(#0000FF))
+            }
+
+        }
+
+        public final static fun values(): R|kotlin/Array<com/javiersc/kotlin/compiler/extensions/playground/Color>| {
+        }
+
+        public final static fun valueOf(value: R|kotlin/String|): R|com/javiersc/kotlin/compiler/extensions/playground/Color| {
+        }
+
+        public final static val entries: R|kotlin/enums/EnumEntries<com/javiersc/kotlin/compiler/extensions/playground/Color>|
+            public get(): R|kotlin/enums/EnumEntries<com/javiersc/kotlin/compiler/extensions/playground/Color>|
+
+    }
+    public final object Registry : R|kotlin/Any| {
+        private constructor(): R|com/javiersc/kotlin/compiler/extensions/playground/Registry| {
+            super<R|kotlin/Any|>()
+        }
+
+        private final val items: R|kotlin/collections/MutableList<kotlin/String>| = R|kotlin/collections/mutableListOf|<R|kotlin/String|>()
+            private get(): R|kotlin/collections/MutableList<kotlin/String>|
+
+        public final val size: R|kotlin/Int|
+            public get(): R|kotlin/Int| {
+                ^ this@R|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.items|.R|SubstitutionOverride<kotlin/collections/MutableList.size: R|kotlin/Int|>|
+            }
+
+        public final fun register(item: R|kotlin/String|): R|kotlin/Unit| {
+            this@R|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.items|.R|kotlin/collections/plusAssign|<R|kotlin/String|>(R|<local>/item|)
+        }
+
+    }
+    public final class Box<T> : R|kotlin/Any| {
+        public constructor<T>(value: R|T|): R|com/javiersc/kotlin/compiler/extensions/playground/Box<T>| {
+            super<R|kotlin/Any|>()
+        }
+
+        public final val value: R|T| = R|<local>/value|
+            public get(): R|T|
+
+        public final fun <R> map(transform: R|(T) -> R|): R|com/javiersc/kotlin/compiler/extensions/playground/Box<R>| {
+            ^map R|com/javiersc/kotlin/compiler/extensions/playground/Box.Box|<R|R|>(R|<local>/transform|.R|SubstitutionOverride<kotlin/Function1.invoke: R|R|>|(this@R|com/javiersc/kotlin/compiler/extensions/playground/Box|.R|com/javiersc/kotlin/compiler/extensions/playground/Box.value|))
+        }
+
+    }
+    public final fun <T> R|com/javiersc/kotlin/compiler/extensions/playground/Result<T>|.getOrElse(default: R|T|): R|T| {
+        ^getOrElse when (lval <when-subject>: R|com/javiersc/kotlin/compiler/extensions/playground/Result<T>| = this@R|com/javiersc/kotlin/compiler/extensions/playground/getOrElse|) {
+            ($subj$ is R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success<T>|) ->  {
+                this@R|com/javiersc/kotlin/compiler/extensions/playground/getOrElse|.R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Result.Success.value: R|T|>|
+            }
+            ($subj$ is R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure|) ->  {
+                R|<local>/default|
+            }
+        }
+
+    }
+    public final inline fun <T> measure(block: R|() -> T|): R|T| {
+        ^measure R|<local>/block|.R|SubstitutionOverride<kotlin/Function0.invoke: R|T|>|()
+    }
+    public final fun R|kotlin/String|.shout(): R|kotlin/String| {
+        ^shout this@R|com/javiersc/kotlin/compiler/extensions/playground/shout|.R|kotlin/text/uppercase|().R|kotlin/String.plus|(String(!))
+    }
+    public final fun box(): R|kotlin/String| {
+        lval shapes: R|kotlin/collections/List<com/javiersc/kotlin/compiler/extensions/playground/Shape>| = R|kotlin/collections/listOf|<R|com/javiersc/kotlin/compiler/extensions/playground/Shape|>(vararg(R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.Rectangle|(Double(2.0), Double(3.0)), R|com/javiersc/kotlin/compiler/extensions/playground/Square.Square|(Double(2.0))))
+        lval totalArea: R|kotlin/Double| = R|<local>/shapes|.R|kotlin/collections/sumOf|<R|com/javiersc/kotlin/compiler/extensions/playground/Shape|>(Q|com/javiersc/kotlin/compiler/extensions/playground/Shape|::R|com/javiersc/kotlin/compiler/extensions/playground/Shape.area|)
+        when () {
+            !=(R|<local>/totalArea|, Double(10.0)) ->  {
+                ^box <strcat>(String(Fail: total area is ), R|<local>/totalArea|)
+            }
+        }
+
+        lval <destruct>: R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle| = R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.Rectangle|(Double(1.0), Double(2.0))
+        lval width: R|kotlin/Double| = R|<local>/<destruct>|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.component1|()
+        lval height: R|kotlin/Double| = R|<local>/<destruct>|.R|com/javiersc/kotlin/compiler/extensions/playground/Rectangle.component2|()
+        when () {
+            !=(R|<local>/width|.R|kotlin/Double.plus|(R|<local>/height|), Double(3.0)) ->  {
+                ^box String(Fail: destructuring)
+            }
+        }
+
+        lval success: R|com/javiersc/kotlin/compiler/extensions/playground/Result<kotlin/Int>| = Q|com/javiersc/kotlin/compiler/extensions/playground/Result|.R|com/javiersc/kotlin/compiler/extensions/playground/Result.Success.Success|<R|kotlin/Int|>(Int(42))
+        when () {
+            !=(R|<local>/success|.R|com/javiersc/kotlin/compiler/extensions/playground/getOrElse|<R|kotlin/Int|>(Int(0)), Int(42)) ->  {
+                ^box String(Fail: success)
+            }
+        }
+
+        lval failure: R|com/javiersc/kotlin/compiler/extensions/playground/Result<kotlin/Int>| = Q|com/javiersc/kotlin/compiler/extensions/playground/Result|.R|com/javiersc/kotlin/compiler/extensions/playground/Result.Failure.Failure|(String(Error))
+        when () {
+            !=(R|<local>/failure|.R|com/javiersc/kotlin/compiler/extensions/playground/getOrElse|<R|kotlin/Int|>(Int(-1)), Int(-1)) ->  {
+                ^box String(Fail: failure)
+            }
+        }
+
+        when () {
+            !=(Q|com/javiersc/kotlin/compiler/extensions/playground/Color|.R|com/javiersc/kotlin/compiler/extensions/playground/Color.entries*s|.R|kotlin/collections/joinToString|<R|com/javiersc/kotlin/compiler/extensions/playground/Color|>(<L> = joinToString@fun <anonymous>(it: R|com/javiersc/kotlin/compiler/extensions/playground/Color|): R|kotlin/CharSequence| <inline=NoInline>  {
+                ^ R|<local>/it|.R|com/javiersc/kotlin/compiler/extensions/playground/Color.hex|
+            }
+            ), String(#FF0000, #00FF00, #0000FF)) ->  {
+                ^box String(Fail: color)
+            }
+        }
+
+        Q|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.register|(String(first))
+        Q|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.register|(String(second))
+        when () {
+            !=(Q|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.size|, Int(2)) ->  {
+                ^box <strcat>(String(Fail: registry size is ), Q|com/javiersc/kotlin/compiler/extensions/playground/Registry|.R|com/javiersc/kotlin/compiler/extensions/playground/Registry.size|)
+            }
+        }
+
+        when () {
+            !=(R|com/javiersc/kotlin/compiler/extensions/playground/Box.Box|<R|kotlin/Int|>(Int(21)).R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Box.map: R|com/javiersc/kotlin/compiler/extensions/playground/Box<R>|>|<R|kotlin/Int|>(<L> = map@fun <anonymous>(it: R|kotlin/Int|): R|kotlin/Int| <inline=NoInline>  {
+                ^ R|<local>/it|.R|kotlin/Int.times|(Int(2))
+            }
+            ).R|SubstitutionOverride<com/javiersc/kotlin/compiler/extensions/playground/Box.value: R|kotlin/Int|>|, Int(42)) ->  {
+                ^box String(Fail: box)
+            }
+        }
+
+        lval shouted: R|kotlin/String| = R|com/javiersc/kotlin/compiler/extensions/playground/measure|<R|kotlin/String|>(<L> = measure@fun <anonymous>(): R|kotlin/String| <inline=Inline, kind=UNKNOWN>  {
+            ^ String(hello).R|com/javiersc/kotlin/compiler/extensions/playground/shout|()
+        }
+        )
+        when () {
+            !=(R|<local>/shouted|, String(HELLO!)) ->  {
+                ^box <strcat>(String(Fail: shouted is ), R|<local>/shouted|)
+            }
+        }
+
+        ^box String(OK)
+    }
