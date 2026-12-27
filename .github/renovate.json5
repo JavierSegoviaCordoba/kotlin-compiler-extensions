@@ -1,6 +1,6 @@
 {
   extends: [
-    'github>JavierSegoviaCordoba/reusable-workflows//.github/renovate-reusable.json',
+    'github>JavierSegoviaCordoba/renovate//renovate.json5',
   ],
   packageRules: [
     {
